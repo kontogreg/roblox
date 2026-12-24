@@ -924,8 +924,8 @@ local message = makeText("TextLabel", UDim2.fromScale(0.7, 0.25), UDim2.fromScal
 
 local help = makeText("TextLabel", UDim2.new(0.8, 0, 0, 56), UDim2.fromScale(0.5, 0.58), top)
 help.Text = if UserInputService.TouchEnabled
-	then "Κράτα το ΠΕΤΑ!, σύρε για να σημαδέψεις, άφησε για βολή.\nΠάτα ένα θρανίο σου για να αλλάξεις θέση."
-	else "Κράτα αριστερό κλικ, σημάδεψε, άφησε για βολή. Δεξί κλικ για ακύρωση.\nΠάτα ένα θρανίο σου για να αλλάξεις θέση."
+	then "Κράτα το ΠΕΤΑ!, σύρε για να σημαδέψεις, άφησε για βολή.\nΆλλαξε θρανίο με τα βελάκια κάτω αριστερά."
+	else "Κράτα αριστερό κλικ, σημάδεψε, άφησε για βολή. Δεξί κλικ για ακύρωση.\nΆλλαξε θρανίο με W A S D ή με κλικ πάνω του."
 
 local throwButton = makeText("TextButton", UDim2.fromOffset(120, 120), UDim2.new(1, -24, 1, -16), Vector2.new(1, 1), Color3.fromRGB(245, 150, 30))
 throwButton.Text = "ΠΕΤΑ!"
@@ -939,6 +939,29 @@ local cancelButton = makeText("TextLabel", UDim2.fromOffset(90, 90), UDim2.new(1
 cancelButton.Text = "ΑΚΥΡΟ"
 cancelButton.UICorner.CornerRadius = UDim.new(0.5, 0)
 cancelButton.Visible = false
+
+-- Κουμπιά για αλλαγή θρανίου. Δείχνουν και τα πλήκτρα, γιατί τα πίσω θρανία δεν φαίνονται στην οθόνη
+local movePad = Instance.new("Frame")
+movePad.Name = "MovePad"
+movePad.BackgroundTransparency = 1
+movePad.AnchorPoint = Vector2.new(0, 1)
+movePad.Position = UDim2.new(0, 24, 1, -16)
+movePad.Size = UDim2.fromOffset(164, 108)
+movePad.Parent = gui
+local moveButtons = {}
+for _, info in {
+	{ "W", "▲", 56, 0, Vector3.new(0, 0, -1) },
+	{ "A", "◀", 0, 56, Vector3.new(-1, 0, 0) },
+	{ "S", "▼", 56, 56, Vector3.new(0, 0, 1) },
+	{ "D", "▶", 112, 56, Vector3.new(1, 0, 0) },
+} do
+	local position = UDim2.fromOffset(info[3], info[4])
+	local button = makeText("TextButton", UDim2.fromOffset(52, 52), position, Vector2.zero, DARK)
+	button.Name = info[1]
+	button.Text = if UserInputService.TouchEnabled then info[2] else info[1]
+	button.Parent = movePad
+	moveButtons[button] = info[5]
+end
 
 local function furyColor(fury)
 	if fury < 30 then
@@ -971,6 +994,10 @@ local function refresh()
 	throwButton.TextTransparency = if teacher == "Rage" then 0.65 else 0
 	throwButton.TextStrokeTransparency = if teacher == "Rage" then 0.85 else 0.4
 	help.Visible = side ~= nil and timeLeft == 0
+	movePad.Visible = throwButton.Visible and teacher ~= "Rage"
+	for button in moveButtons do
+		button.BackgroundTransparency = if state == "Seated" then 0.2 else 0.7
+	end
 
 	local fury = workspace:GetAttribute("Fury") or 0
 	local rage = teacher == "Rage"
@@ -1134,9 +1161,8 @@ local function showLine(root)
 		count = i
 		-- Πρώτα ο καθηγητής, όπως στον server: αν τον βρει η μπάλα, δεν υπάρχει πόντος
 		if Ball.touches(position, teacher.Position) then
-			if player:GetAttribute("LastChance") then
-				color = Color3.fromRGB(90, 255, 110)
-			end
+			-- Κόκκινη: αν τον πετύχεις, την πληρώνεις
+			color = if player:GetAttribute("LastChance") then Color3.fromRGB(90, 255, 110) else Color3.fromRGB(255, 80, 70)
 			break
 		end
 		-- Εκεί που θα είναι ο αντίπαλος όταν φτάσει η μπάλα, όπως σημαδεύει και η υποβοήθηση
@@ -1229,6 +1255,52 @@ UserInputService.InputEnded:Connect(function(input)
 	throwRequest:FireServer("Throw", aim)
 end)
 UserInputService.WindowFocusReleased:Connect(cancel)
+
+---------------------------------------------------------------------
+-- Αλλαγή θρανίου με πλήκτρα ή κουμπιά. Το κλικ πάνω στο θρανίο το πιάνει ο server.
+---------------------------------------------------------------------
+
+local MOVE_KEYS = {
+	[Enum.KeyCode.W] = Vector3.new(0, 0, -1),
+	[Enum.KeyCode.Up] = Vector3.new(0, 0, -1),
+	[Enum.KeyCode.A] = Vector3.new(-1, 0, 0),
+	[Enum.KeyCode.Left] = Vector3.new(-1, 0, 0),
+	[Enum.KeyCode.S] = Vector3.new(0, 0, 1),
+	[Enum.KeyCode.Down] = Vector3.new(0, 0, 1),
+	[Enum.KeyCode.D] = Vector3.new(1, 0, 0),
+	[Enum.KeyCode.Right] = Vector3.new(1, 0, 0),
+}
+local nextMove = nil -- πατήθηκε όσο ήσουν όρθιος, γίνεται μόλις καθίσεις
+
+local function moveDesk(direction)
+	local state = player:GetAttribute("State")
+	if not movePad.Visible then
+		return
+	elseif state == "Seated" then
+		throwRequest:FireServer("Move", direction)
+	elseif state == "Standing" or state == "Moving" then
+		nextMove = direction
+	end
+end
+
+UserInputService.InputBegan:Connect(function(input, alreadyUsed)
+	local direction = MOVE_KEYS[input.KeyCode]
+	if direction and not alreadyUsed then
+		moveDesk(direction)
+	end
+end)
+for button, direction in moveButtons do
+	button.Activated:Connect(function()
+		moveDesk(direction)
+	end)
+end
+player:GetAttributeChangedSignal("State"):Connect(function()
+	local direction = nextMove
+	nextMove = nil
+	if direction and player:GetAttribute("State") == "Seated" then
+		moveDesk(direction)
+	end
+end)
 
 local function updateAim(deltaTime)
 	trackRival(deltaTime)
@@ -1349,7 +1421,7 @@ local function showBall(id, from, velocity, duration)
 	ball:Destroy()
 end
 
-local function showHit(position, side, points)
+local function showText(position, text, color)
 	local spot = Instance.new("Part")
 	spot.Transparency = 1
 	spot.Anchored = true
@@ -1368,8 +1440,8 @@ local function showHit(position, side, points)
 	label.Font = Enum.Font.GothamBlack
 	label.TextScaled = true
 	label.TextStrokeTransparency = 0
-	label.TextColor3 = if side == "Blue" then BLUE else RED
-	label.Text = if points > 0 then "+" .. points else tostring(points)
+	label.TextColor3 = color
+	label.Text = text
 	label.Parent = billboard
 
 	TweenService:Create(spot, TweenInfo.new(0.9), { Position = spot.Position + Vector3.new(0, 4, 0) }):Play()
@@ -1377,11 +1449,17 @@ local function showHit(position, side, points)
 	spot:Destroy()
 end
 
+local function showHit(position, side, points)
+	showText(position, if points > 0 then "+" .. points else tostring(points), if side == "Blue" then BLUE else RED)
+end
+
 effect.OnClientEvent:Connect(function(kind, ...)
 	if kind == "Ball" then
 		showBall(...)
 	elseif kind == "Stop" then
 		flying[...] = nil
+	elseif kind == "Angry" then
+		showText(..., "ΘΥΜΩΣΕ!", Color3.fromRGB(255, 120, 30))
 	else
 		showHit(...)
 	end
@@ -1509,8 +1587,9 @@ for number, level in LEVELS do
 	end
 end
 
+-- Ο server σβήνει το Ready όταν τελειώσει ο αγώνας, και το μενού ξανανοίγει
 player:GetAttributeChangedSignal("Ready"):Connect(function()
-	gui.Enabled = false
+	gui.Enabled = not player:GetAttribute("Ready")
 end)
 ]]></ProtectedString>
 					<bool name="Disabled">false</bool>
@@ -1629,6 +1708,114 @@ end)
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003eb</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX38BAF9C411E54C35992E6940656EDF39">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- Οι ήχοι του παιχνιδιού. Μόνο ακούει τι γίνεται, δεν αποφασίζει τίποτα.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local SoundService = game:GetService("SoundService")
+
+local effect = ReplicatedStorage:WaitForChild("Effect")
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local player = Players.LocalPlayer
+
+local sounds = {}
+for name, setting in Config.Sounds do
+	local sound = Instance.new("Sound")
+	sound.Name = name
+	sound.SoundId = "rbxassetid://" .. setting.id
+	sound.Volume = setting.volume
+	sound.Looped = setting.looped == true
+	if setting.seconds then -- παίζει μόνο την αρχή ενός μεγάλου ήχου
+		sound.PlaybackRegionsEnabled = true
+		sound.PlaybackRegion = NumberRange.new(0, setting.seconds)
+	end
+	sound.Parent = SoundService
+	sounds[name] = sound
+end
+
+-- Όσο είναι ανοιχτό το μενού μπορεί να παίζουν άλλοι, και δεν πρέπει να ακούγονται.
+local function play(name)
+	if player:GetAttribute("Ready") then
+		sounds[name]:Play()
+	end
+end
+
+player:GetAttributeChangedSignal("Ready"):Connect(function()
+	play("Click")
+end)
+
+player:GetAttributeChangedSignal("State"):Connect(function()
+	if player:GetAttribute("State") == "Caught" then
+		play("Caught")
+	end
+end)
+
+effect.OnClientEvent:Connect(function(kind, _, _, points)
+	if kind == "Ball" then
+		play("Throw")
+	elseif kind == "Angry" or (kind == "Hit" and points > 0) then -- στην ποινή ακούγεται ήδη το Caught
+		play("Hit")
+	end
+end)
+
+workspace:GetAttributeChangedSignal("Teacher"):Connect(function()
+	local state = workspace:GetAttribute("Teacher")
+	if state == "Warning" then
+		play("Warning")
+	elseif state == "Rage" then
+		play("Roar")
+		play("RageMusic")
+	end
+	if state ~= "Rage" then
+		sounds.RageMusic:Stop()
+	end
+end)
+
+-- Η αντίστροφη μέτρηση πριν από τον γύρο γράφεται στο Message, με τον αριθμό στην τελευταία γραμμή
+workspace:GetAttributeChangedSignal("Message"):Connect(function()
+	if string.find(workspace:GetAttribute("Message"), "\n%d+$") then
+		play("Tick")
+	end
+end)
+
+local function winning()
+	local side = player:GetAttribute("Side")
+	if not side then
+		return false
+	end
+	local rival = if side == "Blue" then "Red" else "Blue"
+	return workspace:GetAttribute(side) > workspace:GetAttribute(rival)
+end
+
+local lastTime = workspace:GetAttribute("TimeLeft") or 0
+workspace:GetAttributeChangedSignal("TimeLeft"):Connect(function()
+	local timeLeft = workspace:GetAttribute("TimeLeft")
+	if timeLeft == 0 then
+		play(if winning() then "Victory" else "Bell")
+	elseif lastTime == 0 then
+		play("Bell")
+	elseif timeLeft <= Config.LastSecondsTick then
+		play("Tick")
+	end
+	lastTime = timeLeft
+end)
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{69814A4D-CBF6-488A-BDB5-D456C26BF91C}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Sounds</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000f0001</UniqueId>
 				</Properties>
 			</Item>
 		</Item>
@@ -2012,6 +2199,7 @@ return {
 
 	-- Θυμός, από 0 έως 100
 	FuryPerThrow = 8,
+	TeacherHitFury = 25, -- όταν τον πετύχει χαρτάκι. Γυρίζει κι αμέσως προς όποιον το πέταξε
 	QuietSeconds = 3, -- τόση ησυχία χρειάζεται για να αρχίσει να πέφτει
 	FuryDropPerSecond = 2,
 	SuspiciousFury = 30, -- από εδώ και πάνω γυρίζει πιο συχνά
@@ -2046,6 +2234,21 @@ return {
 	BotLastChance = 0.4, -- να σημαδέψει τον καθηγητή όταν έχει τελευταία ευκαιρία
 	BotRageThrowChance = 0.15,
 	BotRunSpeed = 14,
+
+	-- Ήχοι: id από το Creator Store, volume η ένταση (0 για σίγαση), seconds πόσο παίζει από την αρχή
+	LastSecondsTick = 10, -- από πόσα δευτερόλεπτα και κάτω ακούγεται το ρολόι
+	Sounds = {
+		Click = { id = 15675059323, volume = 0.5 }, -- το ΠΑΙΞΕ στο μενού
+		Tick = { id = 15675032796, volume = 0.5 }, -- αντίστροφη μέτρηση
+		Bell = { id = 9113812316, volume = 0.4, seconds = 1.5 }, -- αρχή και τέλος γύρου
+		Throw = { id = 12222200, volume = 0.5 },
+		Hit = { id = 12222152, volume = 0.7 }, -- πόντος
+		Warning = { id = 15675062723, volume = 0.7 }, -- το «!» του καθηγητή
+		Caught = { id = 12222046, volume = 0.7 },
+		Roar = { id = 9120031442, volume = 0.6 }, -- αρχίζει το Rage
+		RageMusic = { id = 1838584069, volume = 0.3, looped = true },
+		Victory = { id = 12222253, volume = 0.6 },
+	},
 }
 ]]></ProtectedString>
 				<string name="ScriptGuid">{12CD2ECC-BE90-44F7-86B2-A6F0D74CEDA6}</string>
@@ -2185,7 +2388,7 @@ local lastThrow = 0
 local ballCount = 0
 local hunted -- αυτόν κυνηγά πρώτα ο καθηγητής, επειδή τον πέτυχε
 local comebackHits = 0
-local startRage -- ορίζεται πιο κάτω, τη χρειάζεται και η μπάλα
+local startRage, angerTeacher -- ορίζονται πιο κάτω, τις χρειάζεται και η μπάλα
 
 -- Ό,τι χρειάζεται η οθόνη των παικτών πάει με attributes στο workspace.
 workspace:SetAttribute("Blue", 0)
@@ -2407,6 +2610,8 @@ local function fly(thrower, aim)
 				if not isRage() then
 					startRage()
 				end
+			elseif not inRage and not isRage() then
+				angerTeacher(thrower)
 			end
 			return
 		end
@@ -2439,6 +2644,21 @@ local function moveTo(fighter, desk)
 	end
 end
 
+-- Στο πιο κοντινό δικό του θρανίο προς αυτή την κατεύθυνση, αν υπάρχει.
+local function moveToward(fighter, direction)
+	local best, bestDistance
+	for _, desk in desks[fighter.side] do
+		local offset = desk.floor - fighter.desk.floor
+		local distance = offset:Dot(direction)
+		if distance > 1 and (offset - direction * distance).Magnitude < 1 and (not best or distance < bestDistance) then
+			best, bestDistance = desk, distance
+		end
+	end
+	if best then
+		moveTo(fighter, best)
+	end
+end
+
 ---------------------------------------------------------------------
 -- Καθηγητής
 ---------------------------------------------------------------------
@@ -2468,7 +2688,22 @@ local function patrol()
 	turnTeacher("Walking", TEACHER_POSITION, seconds)
 end
 
-local function runTeacher()
+-- Όποιος τον πετύχει είναι ακόμη όρθιος από τη βολή, άρα τον πιάνει επί τόπου.
+local function turnOn(thrower)
+	local position = teacher.PrimaryPart.Position
+	local toThrower = (thrower.root.Position - position) * Vector3.new(1, 0, 1)
+	turnTeacher("Watching", CFrame.lookAt(position, position + toThrower), 0.15)
+	task.wait(random:NextNumber(Config.WatchSecondsMin, Config.WatchSecondsMax))
+	local distance = (TEACHER_POSITION.Position - position).Magnitude
+	if distance > 1 then -- τον πέτυχε ανάμεσα στα θρανία, γυρίζει πρώτα στον πίνακα
+		turnTeacher("Walking", TEACHER_POSITION, distance / Config.WalkSpeed)
+	end
+end
+
+local function runTeacher(thrower)
+	if thrower and thrower.root then
+		turnOn(thrower)
+	end
 	local again = false -- αν αυτή τη φορά ξαναγυρίζει σχεδόν αμέσως
 	while true do
 		turnTeacher("Writing", TEACHER_POSITION, 0.3)
@@ -2606,14 +2841,25 @@ function startRage()
 	teacherThread = task.spawn(runRage)
 end
 
-local function addFury()
+local function addFury(amount)
 	lastThrow = os.clock()
-	local fury = math.min(100, workspace:GetAttribute("Fury") + Config.FuryPerThrow)
+	local fury = math.min(100, workspace:GetAttribute("Fury") + amount)
 	workspace:SetAttribute("Fury", fury)
 	if fury == 100 then
 		setComeback(nil)
 		startRage()
 	end
+end
+
+function angerTeacher(thrower)
+	effect:FireAllClients("Angry", teacher.PrimaryPart.Position)
+	addFury(Config.TeacherHitFury)
+	if isRage() then
+		hunted = thrower
+		return
+	end
+	task.cancel(teacherThread)
+	teacherThread = task.spawn(runTeacher, thrower)
 end
 
 local function velocityOf(fighter)
@@ -2663,7 +2909,7 @@ local function throw(fighter, aim)
 
 	task.spawn(fly, fighter, aim)
 	action = setState(fighter, "Standing", 0.15)
-	addFury()
+	addFury(Config.FuryPerThrow)
 	task.wait(Config.RecoverSeconds)
 	if fighter.action == action then
 		setState(fighter, "Seated", 0.15)
@@ -2703,7 +2949,7 @@ local function botBlocked(bot)
 	return reach < flatOffset(from, position).Magnitude - Config.HitRadius
 end
 
--- Στο Rage, όποιος πετύχει τον καθηγητή χάνει πόντο. Είναι στη μέση;
+-- Όποιος πετύχει τον καθηγητή την πληρώνει. Είναι στη μέση;
 local function teacherInWay(bot, aim)
 	local from = bot.root.Position + Ball.HAND
 	local velocity = Ball.launch(from, aim)
@@ -2730,8 +2976,10 @@ local function botThrow(bot)
 		end
 	end
 	local aim = botAim(bot)
-	if aim and not (isRage() and teacherInWay(bot, aim)) then
+	if aim and (hasLastChance(bot) or not teacherInWay(bot, aim)) then
 		throw(bot, aim)
+	else
+		cancelAim(bot) -- αλλιώς θα έμενε όρθιο χωρίς να πετάξει
 	end
 end
 
@@ -2793,6 +3041,8 @@ throwRequest.OnServerEvent:Connect(function(player, action, value)
 		cancelAim(fighter)
 	elseif action == "Throw" and typeof(value) == "Vector3" and value == value then
 		throw(fighter, value)
+	elseif action == "Move" and typeof(value) == "Vector3" and value == value then
+		moveToward(fighter, value)
 	end
 end)
 
@@ -2862,16 +3112,21 @@ Players.PlayerRemoving:Connect(function(player)
 	end
 end)
 
--- Όποιος περιμένει φεύγει από το θρανίο και χάνει την πλευρά του, αλλιώς θα τον έπαιρναν για αντίπαλο.
-local function bench(player)
-	if player:GetAttribute("Side") then
+-- Πίσω στο μενού. Χάνει και την πλευρά του, αλλιώς οι επόμενοι θα τον έπαιρναν για αντίπαλο.
+local function sendToMenu(player)
+	local place = table.find(queue, player)
+	if place then
+		table.remove(queue, place)
+	end
+	if player.Parent == Players then
 		player:SetAttribute("Side", nil)
 		player:SetAttribute("State", nil)
+		player:SetAttribute("Ready", nil)
 		player:LoadCharacterAsync()
 	end
 end
 
--- Επιστρέφει το μήνυμα που γράφει η οθόνη στο τέλος.
+-- Επιστρέφει το μήνυμα που γράφει η οθόνη στο τέλος, και αν ο αγώνας κόπηκε επειδή ήρθε αντίπαλος.
 local function playRound()
 	local bot = if fighters.Red.player then nil else fighters.Red
 	playing = true
@@ -2880,6 +3135,7 @@ local function playRound()
 	local botThread = if bot then task.spawn(runBot, bot) else nil
 
 	local message
+	local rivalCame = false
 	for timeLeft = Config.RoundSeconds, 1, -1 do
 		workspace:SetAttribute("TimeLeft", timeLeft)
 		task.wait(1)
@@ -2891,6 +3147,7 @@ local function playRound()
 			break
 		elseif bot and #queue > 1 then
 			message = "Ήρθε αντίπαλος!"
+			rivalCame = true
 			break
 		end
 	end
@@ -2907,7 +3164,7 @@ local function playRound()
 	for _, fighter in fighters do
 		setState(fighter, "Seated", 0.15)
 	end
-	return message or resultMessage()
+	return message or resultMessage(), rivalCame
 end
 
 while true do
@@ -2918,9 +3175,6 @@ while true do
 	-- Παίζουν οι δύο πρώτοι. Αν είναι μόνο ένας, παίζει με το bot.
 	newFighter("Blue", queue[1])
 	newFighter("Red", queue[2])
-	for place = 3, #queue do
-		task.spawn(bench, queue[place])
-	end
 	workspace:SetAttribute("Blue", 0)
 	workspace:SetAttribute("Red", 0)
 
@@ -2930,13 +3184,19 @@ while true do
 	end
 	workspace:SetAttribute("Message", "")
 
-	workspace:SetAttribute("Message", playRound() .. "\nΡεβάνς σε λίγο...")
+	local message, rivalCame = playRound()
+	workspace:SetAttribute("Message", message .. (if rivalCame then "\nΞεκινάτε σε λίγο..." else "\nΕπιστροφή στο μενού..."))
 	task.wait(Config.ResultSeconds)
-	if fighters.Red.model then
-		fighters.Red.model:Destroy()
-	elseif #queue > 2 and not someoneLeft() then
-		-- Περιμένει κι άλλος: ο πρώτος πάει στο τέλος, άρα καθένας παίζει δύο γύρους και μετά περιμένει
-		table.insert(queue, table.remove(queue, 1))
+	workspace:SetAttribute("Message", "")
+
+	local finished = table.clone(fighters)
+	table.clear(fighters) -- πριν το sendToMenu, αλλιώς ο νέος χαρακτήρας θα ξανακαθόταν στο θρανίο
+	for _, fighter in finished do
+		if fighter.model then
+			fighter.model:Destroy()
+		elseif not rivalCame then
+			task.spawn(sendToMenu, fighter.player)
+		end
 	end
 end
 ]]></ProtectedString>
