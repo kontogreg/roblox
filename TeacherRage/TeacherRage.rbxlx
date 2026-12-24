@@ -3033,6 +3033,14 @@ end)
 -- Τι ζητούν οι παίκτες
 ---------------------------------------------------------------------
 
+-- Οι τέσσερις κατευθύνσεις που στέλνει η οθόνη. Οτιδήποτε άλλο αγνοείται.
+local MOVE_DIRECTIONS = {
+	Vector3.new(0, 0, -1),
+	Vector3.new(0, 0, 1),
+	Vector3.new(-1, 0, 0),
+	Vector3.new(1, 0, 0),
+}
+
 -- Το nextThrow κόβει το spam. Το value == value πιάνει το NaN, και η Ball.launch κρατά τον στόχο μέσα στην τάξη.
 throwRequest.OnServerEvent:Connect(function(player, action, value)
 	local fighter = fighterOf(player)
@@ -3045,7 +3053,7 @@ throwRequest.OnServerEvent:Connect(function(player, action, value)
 		cancelAim(fighter)
 	elseif action == "Throw" and typeof(value) == "Vector3" and value == value then
 		throw(fighter, value)
-	elseif action == "Move" and typeof(value) == "Vector3" and value == value then
+	elseif action == "Move" and table.find(MOVE_DIRECTIONS, value) then
 		moveToward(fighter, value)
 	end
 end)
@@ -3099,6 +3107,16 @@ local function resultMessage()
 		return "Ισοπαλία!"
 	end
 	return "Νικητής: " .. nameOf(if blue > red then fighters.Blue else fighters.Red)
+end
+
+-- Κάποιος έφυγε στην αντίστροφη μέτρηση: νικά ο αντίπαλός του.
+local function walkoverMessage()
+	for _, fighter in fighters do
+		if fighter.player and fighter.player.Parent == Players then
+			return "Νικητής: " .. nameOf(fighter) .. "\nΟ αντίπαλός σου παραιτήθηκε"
+		end
+	end
+	return "Ο αντίπαλος έφυγε" -- έπαιζε με το bot, δεν έμεινε κανείς να νικήσει
 end
 
 local queue = {} -- όσοι πάτησαν «ΠΑΙΞΕ» στο μενού, με τη σειρά που θα παίξουν
@@ -3183,7 +3201,7 @@ while true do
 	workspace:SetAttribute("Red", 0)
 
 	local count = Config.CountdownSeconds
-	while count > 0 do
+	while count > 0 and not someoneLeft() do
 		workspace:SetAttribute("Message", nameOf(fighters.Blue) .. " vs " .. nameOf(fighters.Red) .. "\n" .. count)
 		task.wait(1)
 		count -= 1
@@ -3196,7 +3214,12 @@ while true do
 	end
 	workspace:SetAttribute("Message", "")
 
-	local message, rivalCame = playRound()
+	local message, rivalCame
+	if someoneLeft() then
+		message = walkoverMessage()
+	else
+		message, rivalCame = playRound()
+	end
 	workspace:SetAttribute("Message", message .. (if rivalCame then "\nΞεκινάτε σε λίγο..." else "\nΕπιστροφή στο μενού..."))
 	task.wait(Config.ResultSeconds)
 	workspace:SetAttribute("Message", "")
