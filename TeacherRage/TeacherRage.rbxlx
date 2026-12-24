@@ -3182,9 +3182,17 @@ while true do
 	workspace:SetAttribute("Blue", 0)
 	workspace:SetAttribute("Red", 0)
 
-	for count = Config.CountdownSeconds, 1, -1 do
+	local count = Config.CountdownSeconds
+	while count > 0 do
 		workspace:SetAttribute("Message", nameOf(fighters.Blue) .. " vs " .. nameOf(fighters.Red) .. "\n" .. count)
 		task.wait(1)
+		count -= 1
+		if fighters.Red.model and #queue > 1 and not someoneLeft() then
+			-- Ήρθε αντίπαλος πριν αρχίσει ο αγώνας: παίρνει τη θέση του bot και μετράμε από την αρχή
+			fighters.Red.model:Destroy()
+			newFighter("Red", queue[2])
+			count = Config.CountdownSeconds
+		end
 	end
 	workspace:SetAttribute("Message", "")
 
