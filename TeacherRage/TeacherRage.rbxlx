@@ -2688,7 +2688,7 @@ local function patrol()
 	turnTeacher("Walking", TEACHER_POSITION, seconds)
 end
 
--- Όποιος τον πετύχει είναι ακόμη όρθιος από τη βολή, άρα τον πιάνει επί τόπου.
+-- Γυρίζει προς όποιον τον πέτυχε και κοιτάζει όλη την τάξη. Την τιμωρία τη βάζει η angerTeacher.
 local function turnOn(thrower)
 	local position = teacher.PrimaryPart.Position
 	local toThrower = (thrower.root.Position - position) * Vector3.new(1, 0, 1)
@@ -2860,6 +2860,10 @@ function angerTeacher(thrower)
 	end
 	task.cancel(teacherThread)
 	teacherThread = task.spawn(runTeacher, thrower)
+	-- Τον πιάνει πάντα, ακόμη κι αν πρόλαβε να καθίσει όσο πετούσε η μπάλα
+	if thrower.state ~= "Caught" then
+		task.spawn(catch, thrower)
+	end
 end
 
 local function velocityOf(fighter)
