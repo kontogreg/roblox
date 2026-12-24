@@ -1,0 +1,3710 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="R0">
+		<Properties>
+			<float name="AirDensity">0.00120000006</float>
+			<float name="AirTurbulenceIntensity">0</float>
+			<bool name="AllowThirdPartySales">false</bool>
+			<token name="AuthorityMode">1</token>
+			<token name="AvatarUnificationMode">0</token>
+			<token name="ClientAnimatorThrottling">0</token>
+			<Ref name="CurrentCamera">RBXE75D3FAC0F024F61867233A104E7177B</Ref>
+			<double name="DistributedGameTime">0</double>
+			<token name="EnableSLIMAvatars">0</token>
+			<token name="ExpandedTerrain">0</token>
+			<bool name="ExplicitAutoJoints">true</bool>
+			<bool name="FallHeightEnabled">true</bool>
+			<float name="FallenPartsDestroyHeight">-500</float>
+			<token name="FluidForces">0</token>
+			<Vector3 name="GlobalWind">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="Gravity">196.199997</float>
+			<token name="IKControlConstraintSupport">0</token>
+			<token name="ImprovedPhysicsReplication">0</token>
+			<token name="InputSinkEnabled">0</token>
+			<token name="LayeredClothingCacheOptimizations">0</token>
+			<token name="LuauTypeCheckMode">0</token>
+			<token name="MapTVRemoteToGamepadKeycodes">0</token>
+			<token name="MeshPartHeadsAndAccessories">0</token>
+			<token name="MeshStreamingAndImprovedLods">0</token>
+			<token name="ModelStreamingBehavior">0</token>
+			<token name="NextGenerationPhysicsSolver">0</token>
+			<token name="NextGenerationReplication">0</token>
+			<token name="ParticlesUseDynamicWind">0</token>
+			<token name="PathfindingUseImprovedSearch">0</token>
+			<token name="PhysicsSteppingMethod">0</token>
+			<token name="PlayerCharacterDestroyBehavior">0</token>
+			<token name="PlayerScriptsUseInputActionSystem">0</token>
+			<token name="PredictiveStreamingMode">0</token>
+			<token name="RejectCharacterDeletions">0</token>
+			<token name="RenderingCacheOptimizations">0</token>
+			<token name="ReplicationFrequency">0</token>
+			<token name="ReplicationThroughput">0</token>
+			<token name="Retargeting">0</token>
+			<token name="SandboxedInstanceMode">0</token>
+			<token name="SignalBehavior2">0</token>
+			<token name="StreamOutBehavior">0</token>
+			<bool name="StreamingAdaptiveRadius">false</bool>
+			<bool name="StreamingEnabled">false</bool>
+			<token name="StreamingIntegrityMode">0</token>
+			<int name="StreamingMinRadius">64</int>
+			<int name="StreamingTargetRadius">1024</int>
+			<bool name="TerrainWeldsFixed">true</bool>
+			<token name="TouchEventsUseCollisionGroups">0</token>
+			<bool name="TouchesUseCollisionGroups">false</bool>
+			<token name="UseFixedSimulation">0</token>
+			<token name="UseNewLuauTypeSolver">2</token>
+			<token name="ValidateEnabledProximityPrompt">0</token>
+			<bool name="AutoSimulate">true</bool>
+			<BinaryString name="CollisionGroupData">AQEABP////8HRGVmYXVsdA==</BinaryString>
+			<Vector3 name="GravityDirection">
+				<X>0</X>
+				<Y>-1</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="SimulationRate">1</float>
+			<float name="Wind">0</float>
+			<Vector3 name="WindDirection">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<Content name="ExplorerIconContent">
+				<null></null>
+			</Content>
+			<token name="LevelOfDetail">0</token>
+			<CoordinateFrame name="ModelMeshCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<Vector3 name="ModelMeshSize">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<token name="ModelStreamingMode">0</token>
+			<bool name="NeedsPivotMigration">false</bool>
+			<Ref name="PrimaryPart">null</Ref>
+			<float name="ScaleFactor">1</float>
+			<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<OptionalCoordinateFrame name="WorldPivotData">
+				<CFrame>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CFrame>
+			</OptionalCoordinateFrame>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Workspace</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000002</UniqueId>
+		</Properties>
+		<Item class="Camera" referent="RBXE75D3FAC0F024F61867233A104E7177B">
+			<Properties>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>20</Y>
+					<Z>20</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>-0</R02>
+					<R10>-0</R10>
+					<R11>0.780868828</R11>
+					<R12>0.624695063</R12>
+					<R20>0</R20>
+					<R21>-0.624695063</R21>
+					<R22>0.780868828</R22>
+				</CoordinateFrame>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<float name="FieldOfView">70</float>
+				<token name="FieldOfViewMode">0</token>
+				<CoordinateFrame name="Focus">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>-5</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="HeadLocked">true</bool>
+				<float name="HeadScale">1</float>
+				<token name="OrthographicMode">0</token>
+				<float name="OrthographicSize">35</float>
+				<token name="ProjectionType">0</token>
+				<bool name="VRTiltAndRollEnabled">false</bool>
+				<float name="ViewStretch">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Camera</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003b9</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Terrain" referent="RBXD8DF51072589461CA6A3D352FB536CF6">
+			<Properties>
+				<token name="AcquisitionMethod">0</token>
+				<bool name="Decoration">false</bool>
+				<float name="GrassLength">0.699999988</float>
+				<BinaryString name="MaterialColors"><![CDATA[AAAAAAAAan8/P39rf2Y/ilY+j35fi21PZmxvZbDqw8faiVpHOi4kHh4lZlw76JxKc3trhHta
+gcLgc4RKxr21zq2UlJSM]]></BinaryString>
+				<SharedString name="Materials">leDEa27wHRPaBssaK0OoqQ==</SharedString>
+				<BinaryString name="PhysicsGrid">AgMAAAAAAAAAAAAAAAA=</BinaryString>
+				<BinaryString name="SmoothGrid">AQU=</BinaryString>
+				<bool name="SmoothVoxelsUpgraded">false</bool>
+				<AssetContentMap name="VoxelGridAssetContentMap">[]</AssetContentMap>
+				<Color3 name="WaterColor">
+					<R>0.0500000007</R>
+					<G>0.330000013</G>
+					<B>0.360000014</B>
+				</Color3>
+				<float name="WaterReflectance">1</float>
+				<float name="WaterTransparency">0.300000012</float>
+				<float name="WaterWaveSize">0.150000006</float>
+				<float name="WaterWaveSpeed">10</float>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2044</X>
+					<Y>252</Y>
+					<Z>2044</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Terrain</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ec</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="TimerService" referent="RBX394FEAD7205E45C582062BAC6FBEF040">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TimerService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000036c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CollectionService" referent="RBXFBBE57F5AE17440F85557218F8BD1FCE">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CollectionService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000036d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SoundService" referent="RBX391B0A452F2F4DCDBA84F403E9AD3588">
+		<Properties>
+			<bool name="AcousticSimulationEnabled">false</bool>
+			<token name="AmbientReverb">0</token>
+			<token name="AudioApiByDefault">0</token>
+			<token name="CharacterSoundsUseNewApi">0</token>
+			<token name="DefaultListenerLocation">0</token>
+			<bool name="DiffractionEnabled">true</bool>
+			<float name="DistanceFactor">3.32999992</float>
+			<float name="DopplerScale">1</float>
+			<bool name="IsNewExpForAudioApiByDefault">false</bool>
+			<CoordinateFrame name="ListenerCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<Ref name="ListenerObject">null</Ref>
+			<token name="ListenerType">0</token>
+			<bool name="OcclusionEnabled">true</bool>
+			<bool name="RespectFilteringEnabled">false</bool>
+			<bool name="ReverbEnabled">true</bool>
+			<float name="RolloffScale">1</float>
+			<token name="VolumetricAudio">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SoundService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000036e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoCaptureService" referent="RBXA412C60FD334487B84A514CDA7F2795B">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoCaptureService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000037a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="NonReplicatedCSGDictionaryService" referent="RBX5923D51F0A7C4A23B6DE2B3ACEF79A31">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">NonReplicatedCSGDictionaryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000037b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CSGDictionaryService" referent="RBX7B91DF44CC8C4AF7BA356ACA358F9410">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CSGDictionaryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000037c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Chat" referent="RBX4A64F731CCE347F490B342E240AFF70D">
+		<Properties>
+			<bool name="BubbleChatEnabled">false</bool>
+			<bool name="IsAutoMigrated">false</bool>
+			<bool name="LoadDefaultChat">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Chat</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000382</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Players" referent="RBXE4443FBE98B944C393B4D8C66AEB0894">
+		<Properties>
+			<bool name="BanningEnabled">true</bool>
+			<bool name="CharacterAutoLoads">true</bool>
+			<int name="MaxPlayersInternal">12</int>
+			<int name="PreferredPlayersInternal">0</int>
+			<float name="RespawnTime">5</float>
+			<bool name="UseStrafingAnimations">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Players</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000384</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedFirst" referent="RBXD0E5BC554F0049CAABB7875667B364E2">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedFirst</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000387</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TweenService" referent="RBXF3C094769592419C8C3DEE18C7EE6937">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TweenService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000389</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="MaterialService" referent="RBX03119D4F6D874C7C819AE29FD68EDE84">
+		<Properties>
+			<string name="AsphaltName">Asphalt</string>
+			<string name="BasaltName">Basalt</string>
+			<string name="BrickName">Brick</string>
+			<string name="CardboardName">Cardboard</string>
+			<string name="CarpetName">Carpet</string>
+			<string name="CeramicTilesName">CeramicTiles</string>
+			<string name="ClayRoofTilesName">ClayRoofTiles</string>
+			<string name="CobblestoneName">Cobblestone</string>
+			<string name="ConcreteName">Concrete</string>
+			<string name="CorrodedMetalName">CorrodedMetal</string>
+			<string name="CrackedLavaName">CrackedLava</string>
+			<string name="DiamondPlateName">DiamondPlate</string>
+			<string name="FabricName">Fabric</string>
+			<string name="FoilName">Foil</string>
+			<string name="GlacierName">Glacier</string>
+			<string name="GraniteName">Granite</string>
+			<string name="GrassName">Grass</string>
+			<string name="GroundName">Ground</string>
+			<string name="IceName">Ice</string>
+			<string name="LeafyGrassName">LeafyGrass</string>
+			<string name="LeatherName">Leather</string>
+			<string name="LimestoneName">Limestone</string>
+			<string name="MarbleName">Marble</string>
+			<string name="MetalName">Metal</string>
+			<string name="MudName">Mud</string>
+			<string name="PavementName">Pavement</string>
+			<string name="PebbleName">Pebble</string>
+			<string name="PlasterName">Plaster</string>
+			<string name="PlasticName">Plastic</string>
+			<string name="RockName">Rock</string>
+			<string name="RoofShinglesName">RoofShingles</string>
+			<string name="RubberName">Rubber</string>
+			<string name="SaltName">Salt</string>
+			<string name="SandName">Sand</string>
+			<string name="SandstoneName">Sandstone</string>
+			<string name="SlateName">Slate</string>
+			<string name="SmoothPlasticName">SmoothPlastic</string>
+			<string name="SnowName">Snow</string>
+			<bool name="Use2022MaterialsXml">false</bool>
+			<string name="WoodName">Wood</string>
+			<string name="WoodPlanksName">WoodPlanks</string>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">MaterialService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000038a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TextChatService" referent="RBXBBF3205AE6554B21B6B6627DDAC6B9E8">
+		<Properties>
+			<bool name="ChatTranslationFTUXShown">true</bool>
+			<bool name="ChatTranslationToggleEnabled">false</bool>
+			<token name="ChatVersion">0</token>
+			<bool name="CreateDefaultCommands">true</bool>
+			<bool name="CreateDefaultTextChannels">true</bool>
+			<bool name="HasSeenDeprecationDialog">false</bool>
+			<bool name="IsLegacyChatDisabled">false</bool>
+			<token name="PlatformIntegratedChat">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TextChatService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000038b</UniqueId>
+		</Properties>
+		<Item class="ChatWindowConfiguration" referent="RBXCAC0F05578A24D49925BDFC60E26ECC7">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2999999999999999889</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<float name="HeightScale">1</float>
+				<token name="HorizontalAlignment">1</token>
+				<token name="TextChannelDisplayMode">0</token>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<token name="VerticalAlignment">1</token>
+				<float name="WidthScale">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatWindowConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ee</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChatInputBarConfiguration" referent="RBX75980C845E0942DD9FC9E1C67D89CDF0">
+			<Properties>
+				<bool name="AutocompleteEnabled">true</bool>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2000000000000000111</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<token name="KeyboardKeyCode">47</token>
+				<Color3 name="PlaceholderColor3">
+					<R>0.698039234</R>
+					<G>0.698039234</G>
+					<B>0.698039234</B>
+				</Color3>
+				<Ref name="TargetTextChannel">null</Ref>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatInputBarConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ef</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BubbleChatConfiguration" referent="RBX97F7A38713144A01AC9E0462631AC249">
+			<Properties>
+				<string name="AdorneeName">HumanoidRootPart</string>
+				<Color3 name="BackgroundColor3">
+					<R>0.980392158</R>
+					<G>0.980392158</G>
+					<B>0.980392158</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.10000000000000000555</double>
+				<float name="BubbleDuration">15</float>
+				<float name="BubblesSpacing">6</float>
+				<bool name="Enabled">true</bool>
+				<token name="Font">18</token>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<Vector3 name="LocalPlayerStudsOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="MaxBubbles">3</float>
+				<float name="MaxDistance">100</float>
+				<float name="MinimizeDistance">40</float>
+				<bool name="TailVisible">true</bool>
+				<Color3 name="TextColor3">
+					<R>0.223529413</R>
+					<G>0.23137255</G>
+					<B>0.239215687</B>
+				</Color3>
+				<int64 name="TextSize">16</int64>
+				<float name="VerticalStudsOffset">0</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">BubbleChatConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003f0</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChannelTabsConfiguration" referent="RBXAE2A5991B49D490BBB0376B2E8E46DB0">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0</double>
+				<bool name="Enabled">false</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>700</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Bold.otf</url></CachedFaceId>
+				</Font>
+				<Color3 name="HoverBackgroundColor3">
+					<R>0.490196079</R>
+					<G>0.490196079</G>
+					<B>0.490196079</B>
+				</Color3>
+				<Color3 name="SelectedTabTextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<Color3 name="TextColor3">
+					<R>0.686274529</R>
+					<G>0.686274529</G>
+					<B>0.686274529</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">1</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChannelTabsConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003f1</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="PermissionsService" referent="RBX13D4F4DF31344CA1BDB0931D8C41E095">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PermissionsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000038d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PlayerEmulatorService" referent="RBXF78164CFF10A4C18A4C8DC16B2113111">
+		<Properties>
+			<bool name="CustomPoliciesEnabled">false</bool>
+			<string name="EmulatedCountryCode"></string>
+			<string name="EmulatedGameLocale"></string>
+			<bool name="PlayerEmulationEnabled">false</bool>
+			<bool name="PrerollAdEnabled">false</bool>
+			<bool name="PseudolocalizationEnabled">false</bool>
+			<BinaryString name="SerializedEmulatedPolicyInfo"></BinaryString>
+			<int name="TextElongationFactor">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PlayerEmulatorService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000038e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StudioData" referent="RBXE59271A58C2340E8BB7C294B363F1BB2">
+		<Properties>
+			<bool name="EnableScriptCollabByDefaultOnLoad">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StudioData</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000391</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterPlayer" referent="R12">
+		<Properties>
+			<bool name="AllowCustomAnimations">true</bool>
+			<bool name="AutoJumpEnabled">true</bool>
+			<token name="AvatarJointUpgrade_SerializedRollout">0</token>
+			<float name="CameraMaxZoomDistance">400</float>
+			<float name="CameraMinZoomDistance">0.5</float>
+			<token name="CameraMode">0</token>
+			<bool name="CharacterBreakJointsOnDeath">true</bool>
+			<float name="CharacterJumpHeight">7.19999981</float>
+			<float name="CharacterJumpPower">50</float>
+			<float name="CharacterMaxSlopeAngle">89</float>
+			<bool name="CharacterUseJumpPower">true</bool>
+			<float name="CharacterWalkSpeed">16</float>
+			<bool name="ClassicDeath">true</bool>
+			<bool name="CreateDefaultPlayerModule">true</bool>
+			<token name="DevCameraOcclusionMode">0</token>
+			<token name="DevComputerCameraMovementMode">0</token>
+			<token name="DevComputerMovementMode">0</token>
+			<token name="DevTouchCameraMovementMode">0</token>
+			<token name="DevTouchMovementMode">0</token>
+			<token name="EnableDynamicHeads">0</token>
+			<bool name="EnableMouseLockOption">true</bool>
+			<token name="GameSettingsAvatar">1</token>
+			<token name="GameSettingsR15Collision">0</token>
+			<float name="HealthDisplayDistance">100</float>
+			<bool name="LoadCharacterAppearance">true</bool>
+			<token name="LoadCharacterLayeredClothing">0</token>
+			<token name="LuaCharacterController">0</token>
+			<float name="NameDisplayDistance">100</float>
+			<Ref name="PlaceAvatarRules">null</Ref>
+			<int name="PlayerModuleStatus">0</int>
+			<token name="UseImprovedCharacterEvents">0</token>
+			<bool name="UserEmotesEnabled">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPlayer</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000393</UniqueId>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="R11">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterPlayerScripts</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e8</UniqueId>
+			</Properties>
+			<Item class="LocalScript" referent="R8">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- Κάμερα, οθόνη, κουμπί βολής και εφέ. Δεν αποφασίζει τίποτα για το σκορ.
+local Lighting = game:GetService("Lighting")
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+
+local throwRequest = ReplicatedStorage:WaitForChild("ThrowRequest")
+local effect = ReplicatedStorage:WaitForChild("Effect")
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local Ball = require(ReplicatedStorage:WaitForChild("Ball"))
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+playerGui.ScreenOrientation = Enum.ScreenOrientation.LandscapeSensor
+
+local BLUE = Color3.fromRGB(50, 110, 235)
+local RED = Color3.fromRGB(225, 55, 55)
+local DARK = Color3.fromRGB(25, 25, 35)
+
+---------------------------------------------------------------------
+-- Οθόνη
+---------------------------------------------------------------------
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "TeacherRage"
+gui.ResetOnSpawn = false
+gui.Parent = playerGui
+
+-- Το σκορ πιάνει και τη λωρίδα του Roblox πάνω πάνω, αλλιώς στο κινητό κρύβει τον καθηγητή
+local scoreGui = Instance.new("ScreenGui")
+scoreGui.Name = "Score"
+scoreGui.ResetOnSpawn = false
+scoreGui.ScreenInsets = Enum.ScreenInsets.DeviceSafeInsets
+scoreGui.Parent = playerGui
+
+local function makeText(class, size, position, anchor, color)
+	local item = Instance.new(class)
+	item.Size = size
+	item.Position = position
+	item.AnchorPoint = anchor
+	item.BackgroundColor3 = color or DARK
+	item.BackgroundTransparency = if color then 0 else 1
+	item.Font = Enum.Font.GothamBlack
+	item.TextColor3 = Color3.new(1, 1, 1)
+	item.TextStrokeTransparency = 0.4
+	item.TextScaled = true
+	item.Text = ""
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, 12)
+	corner.Parent = item
+	item.Parent = gui
+	return item
+end
+
+local top = Vector2.new(0.5, 0)
+local blueScore = makeText("TextLabel", UDim2.fromOffset(80, 48), UDim2.new(0.5, -110, 0, 8), top, BLUE)
+local timer = makeText("TextLabel", UDim2.fromOffset(120, 48), UDim2.new(0.5, 0, 0, 8), top, DARK)
+local redScore = makeText("TextLabel", UDim2.fromOffset(80, 48), UDim2.new(0.5, 110, 0, 8), top, RED)
+local status = makeText("TextLabel", UDim2.new(0.6, 0, 0, 34), UDim2.new(0.5, 0, 0, 94), top)
+
+local furyBar = makeText("TextLabel", UDim2.fromOffset(300, 26), UDim2.new(0.5, 0, 0, 62), top, DARK)
+local furyFill = Instance.new("Frame")
+furyFill.BorderSizePixel = 0
+furyFill.Parent = furyBar
+furyBar.UICorner:Clone().Parent = furyFill
+local furyText = makeText("TextLabel", UDim2.fromOffset(280, 22), UDim2.new(0.5, 0, 0, 64), top)
+furyText.ZIndex = 2
+
+for _, item in { blueScore, timer, redScore, furyBar, furyText } do
+	item.Parent = scoreGui
+end
+
+local redLight = Instance.new("ColorCorrectionEffect")
+redLight.Enabled = false
+redLight.Parent = Lighting
+
+-- Το περίγραμμα του καθηγητή το βλέπει μόνο όποιος έχει τελευταία ευκαιρία
+local targetMark = Instance.new("Highlight")
+targetMark.FillColor = Color3.fromRGB(255, 210, 40)
+targetMark.OutlineColor = targetMark.FillColor
+targetMark.FillTransparency = 0.6
+targetMark.Enabled = false
+targetMark.Parent = workspace:WaitForChild("Teacher")
+
+local message = makeText("TextLabel", UDim2.fromScale(0.7, 0.25), UDim2.fromScale(0.5, 0.42), Vector2.new(0.5, 0.5))
+
+local help = makeText("TextLabel", UDim2.new(0.8, 0, 0, 56), UDim2.fromScale(0.5, 0.58), top)
+help.Text = if UserInputService.TouchEnabled
+	then "Κράτα το ΠΕΤΑ!, σύρε για να σημαδέψεις, άφησε για βολή.\nΠάτα ένα θρανίο σου για να αλλάξεις θέση."
+	else "Κράτα αριστερό κλικ, σημάδεψε, άφησε για βολή. Δεξί κλικ για ακύρωση.\nΠάτα ένα θρανίο σου για να αλλάξεις θέση."
+
+local throwButton = makeText("TextButton", UDim2.fromOffset(120, 120), UDim2.new(1, -24, 1, -16), Vector2.new(1, 1), Color3.fromRGB(245, 150, 30))
+throwButton.Text = "ΠΕΤΑ!"
+throwButton.UICorner.CornerRadius = UDim.new(0.5, 0)
+local padding = Instance.new("UIPadding")
+padding.PaddingLeft = UDim.new(0, 14)
+padding.PaddingRight = UDim.new(0, 14)
+padding.Parent = throwButton
+
+local cancelButton = makeText("TextLabel", UDim2.fromOffset(90, 90), UDim2.new(1, -24, 0.5, -40), Vector2.new(1, 0.5), DARK)
+cancelButton.Text = "ΑΚΥΡΟ"
+cancelButton.UICorner.CornerRadius = UDim.new(0.5, 0)
+cancelButton.Visible = false
+
+local function furyColor(fury)
+	if fury < 30 then
+		return Color3.fromRGB(70, 180, 90)
+	elseif fury < 60 then
+		return Color3.fromRGB(235, 190, 40)
+	end
+	return Color3.fromRGB(240, 120, 30)
+end
+
+local rivalBonusUntil = 0 -- ως πότε φαίνεται ότι ο αντίπαλος έφερε το Rage με x3
+
+local function refresh()
+	-- Όσο είναι ανοιχτό το μενού, κρύβεται η οθόνη του αγώνα
+	gui.Enabled = player:GetAttribute("Ready") == true
+	scoreGui.Enabled = gui.Enabled
+	blueScore.Text = tostring(workspace:GetAttribute("Blue") or 0)
+	redScore.Text = tostring(workspace:GetAttribute("Red") or 0)
+	local timeLeft = workspace:GetAttribute("TimeLeft") or 0
+	timer.Text = string.format("%d:%02d", timeLeft // 60, timeLeft % 60)
+	message.Text = workspace:GetAttribute("Message") or ""
+
+	local side = player:GetAttribute("Side")
+	local state = player:GetAttribute("State")
+	local teacher = workspace:GetAttribute("Teacher")
+	throwButton.Visible = side ~= nil and timeLeft > 0
+	-- Στο Rage είναι διάφανο, γιατί ο αντίπαλος τρέχει και πίσω από το κουμπί
+	local faded = teacher == "Rage" or state == "Standing" or state == "Moving" or state == "Caught"
+	throwButton.BackgroundTransparency = if teacher == "Rage" then 0.8 elseif faded then 0.6 else 0
+	throwButton.TextTransparency = if teacher == "Rage" then 0.65 else 0
+	throwButton.TextStrokeTransparency = if teacher == "Rage" then 0.85 else 0.4
+	help.Visible = side ~= nil and timeLeft == 0
+
+	local fury = workspace:GetAttribute("Fury") or 0
+	local rage = teacher == "Rage"
+	furyFill.Size = UDim2.fromScale(fury / 100, 1)
+	furyFill.BackgroundColor3 = if rage then Color3.fromRGB(230, 30, 30) else furyColor(fury)
+	furyText.Text = if rage and side and workspace:GetAttribute("Comeback") == side
+		then "RAGE! ΤΡΙΠΛΟΙ ΠΟΝΤΟΙ"
+		elseif rage then "RAGE! ΔΙΠΛΟΙ ΠΟΝΤΟΙ"
+		else "ΘΥΜΟΣ " .. fury .. "%"
+	redLight.Enabled = rage
+	local lastChance = player:GetAttribute("LastChance")
+	targetMark.Enabled = lastChance == true
+
+	if not side then
+		status.Text = "Περίμενε τον επόμενο γύρο"
+	elseif timeLeft == 0 then
+		status.Text = "" -- τότε φαίνονται οι οδηγίες
+	elseif rage and os.clock() < rivalBonusUntil then
+		status.Text = "Ο ΑΝΤΙΠΑΛΟΣ ΕΝΕΡΓΟΠΟΙΗΣΕ x3!"
+	elseif state == "Caught" then
+		status.Text = if rage then "ΤΙΜΩΡΙΑ!" else "ΣΕ ΕΠΙΑΣΕ!"
+	elseif rage then
+		status.Text = if UserInputService.TouchEnabled then "ΤΡΕΞΕ με το joystick!" else "ΤΡΕΞΕ! (W A S D)"
+	elseif lastChance and (teacher == "Writing" or teacher == "Walking") then
+		status.Text = "ΕΥΚΑΙΡΙΑ x3: πέτυχε τον καθηγητή!"
+	elseif teacher == "Walking" then
+		status.Text = "Περπατάει! Πέτα όταν σου γυρίσει την πλάτη."
+	elseif teacher == "Warning" then
+		status.Text = "Γυρίζει..."
+	elseif teacher == "Watching" then
+		status.Text = "ΜΗΝ ΚΟΥΝΙΕΣΑΙ!"
+	else
+		status.Text = ""
+	end
+end
+workspace.AttributeChanged:Connect(function(name)
+	local comeback = workspace:GetAttribute("Comeback")
+	if name == "Comeback" and comeback ~= "" and comeback ~= player:GetAttribute("Side") then
+		rivalBonusUntil = os.clock() + Config.RivalBonusSeconds
+	end
+	refresh()
+end)
+player.AttributeChanged:Connect(refresh)
+refresh()
+
+---------------------------------------------------------------------
+-- Στόχευση: κρατάς, σημαδεύεις, αφήνεις. Αριστερό κλικ στον υπολογιστή, το κουμπί στο κινητό.
+---------------------------------------------------------------------
+
+local mouse = player:GetMouse()
+local hold = nil -- όσο κρατάς πατημένο: input, button (από το κουμπί;), start, press (αριθμός πατήματος)
+local pressCount = 0
+local nextAsk = 0
+local rivalVelocity, rivalLast = Vector3.zero, nil
+
+local dots = {}
+for i = 1, 40 do
+	local dot = Instance.new("Part")
+	dot.Shape = Enum.PartType.Ball
+	dot.Size = Vector3.new(0.35, 0.35, 0.35)
+	dot.Material = Enum.Material.Neon
+	dot.Anchored = true
+	dot.CanCollide = false
+	dot.CanQuery = false
+	dots[i] = dot
+end
+
+local function myRoot()
+	return player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+end
+
+-- Επιστρέφει το σώμα του αντιπάλου και την κατάστασή του.
+local function findRival()
+	local character = workspace:FindFirstChild("Bot")
+	local state = character and character:GetAttribute("State")
+	for _, other in Players:GetPlayers() do
+		if other ~= player and other:GetAttribute("Side") then
+			character, state = other.Character, other:GetAttribute("State")
+		end
+	end
+	return character and character:FindFirstChild("HumanoidRootPart"), state
+end
+
+-- Η ταχύτητα του αντιπάλου από τη θέση του, γιατί το bot δεν κινείται με φυσική.
+local function trackRival(deltaTime)
+	local root = findRival()
+	if root and rivalLast then
+		local velocity = (root.Position - rivalLast) * Vector3.new(1, 0, 1) / deltaTime
+		rivalVelocity = rivalVelocity:Lerp(velocity, math.min(1, deltaTime * 6))
+	end
+	rivalLast = root and root.Position
+end
+
+local function pointer()
+	if hold.input.UserInputType == Enum.UserInputType.Touch then
+		return Vector2.new(hold.input.Position.X, hold.input.Position.Y)
+	end
+	return Vector2.new(mouse.X, mouse.Y)
+end
+
+local function overCancel()
+	if not hold.button then
+		return false
+	end
+	local center = cancelButton.AbsolutePosition + cancelButton.AbsoluteSize / 2
+	return (pointer() - center).Magnitude < cancelButton.AbsoluteSize.X / 2
+end
+
+-- Από σημείο της οθόνης σε σημείο της τάξης, στο ύψος που σημαδεύουμε.
+local function toRoom(point)
+	local ray = workspace.CurrentCamera:ScreenPointToRay(point.X, point.Y)
+	local distance = if ray.Direction.Y < -0.02 then (Config.AimHeight - ray.Origin.Y) / ray.Direction.Y else 100
+	return ray.Origin + ray.Direction * distance
+end
+
+local function currentAim(root)
+	local rage = player:GetAttribute("State") == "Running"
+	local rival = findRival()
+	local target
+	if rival then
+		local distance = (rival.Position - root.Position).Magnitude
+		target = rival.Position + rivalVelocity * distance / Config.BallSpeed
+	end
+
+	local aim
+	if hold.button then
+		-- Ξεκινά ίσια μπροστά, ή πάνω στον αντίπαλο όταν τρέχεις, και το δάχτυλο το μετακινεί
+		local start = Vector3.new(if player:GetAttribute("Side") == "Blue" then 11 else -11, 0, root.Position.Z)
+		if rage and target then
+			start = target
+		end
+		local point = workspace.CurrentCamera:WorldToScreenPoint(Vector3.new(start.X, Config.AimHeight, start.Z))
+		aim = toRoom(Vector2.new(point.X, point.Y) + (pointer() - hold.start) * Config.AimDragSpeed)
+	else
+		aim = toRoom(pointer())
+	end
+
+	local assist = if rage then Config.AimAssistRage elseif hold.button then Config.AimAssistTouch else 0
+	if target and ((aim - target) * Vector3.new(1, 0, 1)).Magnitude < assist then
+		return target
+	end
+	local teacher = workspace.Teacher.PrimaryPart.Position
+	if player:GetAttribute("LastChance") and ((aim - teacher) * Vector3.new(1, 0, 1)).Magnitude < assist then
+		return teacher
+	end
+	return aim
+end
+
+local function showLine(root)
+	local from = root.Position + Ball.HAND
+	local velocity = Ball.launch(from, currentAim(root))
+	local duration = Ball.flight(from, velocity)
+	local rival, rivalState = findRival()
+	local teacher = workspace:WaitForChild("Teacher").PrimaryPart
+	local color = Color3.new(1, 1, 1)
+	local count = 0
+	for i in dots do
+		local seconds = math.min(i * 0.04, duration)
+		local position = Ball.at(from, velocity, seconds)
+		dots[i].Position = position
+		count = i
+		-- Πρώτα ο καθηγητής, όπως στον server: αν τον βρει η μπάλα, δεν υπάρχει πόντος
+		if Ball.touches(position, teacher.Position) then
+			if player:GetAttribute("LastChance") then
+				color = Color3.fromRGB(90, 255, 110)
+			end
+			break
+		end
+		-- Εκεί που θα είναι ο αντίπαλος όταν φτάσει η μπάλα, όπως σημαδεύει και η υποβοήθηση
+		if rival and Ball.canHit(rivalState) and Ball.touches(position, rival.Position + rivalVelocity * seconds) then
+			color = Color3.fromRGB(90, 255, 110)
+			break
+		elseif seconds == duration then
+			break
+		end
+	end
+	for i, dot in dots do
+		dot.Color = color
+		dot.Size = Vector3.one * (if i == count then 1 else 0.35)
+		dot.Parent = if i <= count then workspace else nil
+	end
+end
+
+local function hideLine()
+	for _, dot in dots do
+		dot.Parent = nil
+	end
+end
+
+local function letGo()
+	hold = nil
+	cancelButton.Visible = false
+	hideLine()
+end
+
+local function askToStand()
+	nextAsk = os.clock() + 0.2
+	throwRequest:FireServer("Aim", hold.press)
+end
+
+local function cancel()
+	if hold then
+		letGo()
+		throwRequest:FireServer("Cancel")
+	end
+end
+
+local function press(input, button)
+	local state = player:GetAttribute("State")
+	if hold or (workspace:GetAttribute("TimeLeft") or 0) == 0 or state == "Caught" or state == "Moving" then
+		return
+	end
+	pressCount += 1
+	hold = { input = input, button = button, press = pressCount }
+	hold.start = pointer()
+	cancelButton.Visible = button
+	if state == "Seated" then
+		askToStand()
+	end
+end
+
+-- Κλικ σε δικό σου θρανίο σημαίνει αλλαγή θέσης, όχι βολή.
+local function overOwnDesk()
+	local target = mouse.Target
+	return target ~= nil and target.Parent.Name == player:GetAttribute("Side") .. "Desk"
+end
+
+throwButton.InputBegan:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+		press(input, true)
+	end
+end)
+UserInputService.InputBegan:Connect(function(input, alreadyUsed)
+	if input.UserInputType == Enum.UserInputType.MouseButton2 then
+		cancel()
+	elseif input.UserInputType == Enum.UserInputType.MouseButton1 and not alreadyUsed and player:GetAttribute("Side") then
+		if player:GetAttribute("State") == "Running" or not overOwnDesk() then
+			press(input, false)
+		end
+	end
+end)
+UserInputService.InputEnded:Connect(function(input)
+	if not hold or input.UserInputType ~= hold.input.UserInputType then
+		return
+	end
+	if input.UserInputType == Enum.UserInputType.Touch and input ~= hold.input then
+		return -- σηκώθηκε το άλλο δάχτυλο, αυτό που τρέχει
+	end
+	local root = myRoot()
+	if not root or overCancel() then
+		cancel()
+		return
+	end
+	local aim = currentAim(root)
+	letGo()
+	throwRequest:FireServer("Throw", aim)
+end)
+UserInputService.WindowFocusReleased:Connect(cancel)
+
+local function updateAim(deltaTime)
+	trackRival(deltaTime)
+	if not hold then
+		return
+	end
+	local root = myRoot()
+	local state = player:GetAttribute("State")
+	if not root or state == "Caught" or workspace:GetAttribute("TimeLeft") == 0 then
+		letGo()
+		return
+	end
+	if state == "Seated" and os.clock() > nextAsk then
+		-- Ξαναρωτάει, γιατί ο server αρνείται όσο δεν έχει περάσει ο χρόνος από την προηγούμενη βολή
+		askToStand()
+	end
+	cancelButton.BackgroundColor3 = if overCancel() then RED else DARK
+	-- Γραμμή μόνο όταν η βολή είναι έτοιμη, άρα και μόνο όσο είσαι εκτεθειμένος
+	-- Μετά από ακύρωση το State μένει για λίγο Aiming από το προηγούμενο πάτημα, γι' αυτό κοιτάμε και το AimPress
+	if state == "Running" or (state == "Aiming" and player:GetAttribute("AimPress") == hold.press) then
+		showLine(root)
+	else
+		hideLine()
+	end
+end
+
+---------------------------------------------------------------------
+-- Καθιστή στάση
+---------------------------------------------------------------------
+
+-- Μοίρες για κάθε άρθρωση, ώστε να κάθεται κάτω με τα γόνατα μπροστά και τα χέρια πάνω τους.
+local SITTING = { Hip = 145, Knee = -80, Ankle = -45, Shoulder = 50, Elbow = 10 }
+
+-- Μετά το animation και πριν από τη φυσική, αλλιώς το animation θα ξανάνοιγε τα πόδια.
+RunService.PreSimulation:Connect(function()
+	for _, other in Players:GetPlayers() do
+		local character = other.Character
+		if character and other:GetAttribute("Side") and not Ball.canHit(other:GetAttribute("State")) then
+			for name, degrees in SITTING do
+				for _, side in { "Left", "Right" } do
+					local joint = character:FindFirstChild(side .. name, true)
+					if joint then -- ο χαρακτήρας μπορεί να φορτώνει ακόμη
+						joint.Transform = CFrame.Angles(math.rad(degrees), 0, 0)
+					end
+				end
+			end
+		end
+	end
+end)
+
+---------------------------------------------------------------------
+-- Κάμερα: πίσω από τον παίκτη, να φαίνονται ο αντίπαλος και ο καθηγητής
+---------------------------------------------------------------------
+
+-- Στο Rage τρέχουν όλοι παντού, άρα η κάμερα τους χωράει και τους τρεις: όσο απομακρύνονται, ανεβαίνει.
+local function rageView(root)
+	local low, high = root.Position, root.Position
+	for _, other in { workspace.Teacher.PrimaryPart, (findRival()) } do
+		low, high = low:Min(other.Position), high:Max(other.Position)
+	end
+	local spread = high - low
+	local distance = math.max(22, math.max(spread.X * 0.5, spread.Z * 0.75) + 14)
+	local middle = (low + high) / 2 - Vector3.new(0, 0, 3) -- λίγο προς τον πίνακα, για να μη μένει ο καθηγητής πίσω από το σκορ
+	-- Το 27 την κρατά μέσα από τον πίσω τοίχο
+	local position = Vector3.new(middle.X, 2 + distance * 0.85, math.min(middle.Z + distance * 0.53, 27))
+	return position, Vector3.new(middle.X, 2, middle.Z)
+end
+
+local cameraPosition, cameraTarget = Vector3.new(0, 14, 26), Vector3.new(0, 2, -10)
+RunService:BindToRenderStep("ClassCamera", Enum.RenderPriority.Camera.Value + 1, function(deltaTime)
+	local position, target = Vector3.new(0, 14, 26), Vector3.new(0, 2, -10)
+	local speed = 8
+	local side = player:GetAttribute("Side")
+	local root = myRoot()
+	if side and root then
+		local sign = if side == "Blue" then -1 else 1
+		position = Vector3.new(root.Position.X + sign * 9, 11, root.Position.Z + 11)
+		target = Vector3.new(-sign * 3, 2, -8)
+		if workspace:GetAttribute("Teacher") == "Rage" then
+			position, target = rageView(root)
+			speed = 4 -- πιο αργά, για να μην πηδάει όταν κάποιος γυρίζει στο θρανίο του
+		end
+	end
+	local blink = 150 + 60 * math.sin(os.clock() * 10)
+	redLight.TintColor = Color3.fromRGB(255, blink, blink)
+	cameraTarget = cameraTarget:Lerp(target, math.min(1, deltaTime * speed))
+	cameraPosition = cameraPosition:Lerp(position, math.min(1, deltaTime * speed))
+	local camera = workspace.CurrentCamera
+	camera.CameraType = Enum.CameraType.Scriptable
+	camera.CFrame = CFrame.lookAt(cameraPosition, cameraTarget)
+	updateAim(deltaTime)
+end)
+
+---------------------------------------------------------------------
+-- Εφέ
+---------------------------------------------------------------------
+
+local flying = {} -- οι μπάλες στον αέρα, με το νούμερο που τους έδωσε ο server
+
+local function showBall(id, from, velocity, duration)
+	local ball = Instance.new("Part")
+	ball.Shape = Enum.PartType.Ball
+	ball.Size = Vector3.new(1.1, 1.1, 1.1)
+	ball.Color = Color3.new(1, 1, 1)
+	ball.Anchored = true
+	ball.CanCollide = false
+	ball.CanQuery = false
+	ball.Position = from
+	ball.Parent = workspace
+	flying[id] = ball
+
+	local elapsed = 0
+	while elapsed < duration and flying[id] do
+		elapsed += RunService.Heartbeat:Wait()
+		ball.Position = Ball.at(from, velocity, math.min(elapsed, duration))
+	end
+	flying[id] = nil
+	ball:Destroy()
+end
+
+local function showHit(position, side, points)
+	local spot = Instance.new("Part")
+	spot.Transparency = 1
+	spot.Anchored = true
+	spot.CanCollide = false
+	spot.CanQuery = false
+	spot.Position = position + Vector3.new(0, 3, 0)
+	spot.Parent = workspace
+
+	local billboard = Instance.new("BillboardGui")
+	billboard.Size = UDim2.fromScale(4, 4)
+	billboard.AlwaysOnTop = true
+	billboard.Parent = spot
+	local label = Instance.new("TextLabel")
+	label.Size = UDim2.fromScale(1, 1)
+	label.BackgroundTransparency = 1
+	label.Font = Enum.Font.GothamBlack
+	label.TextScaled = true
+	label.TextStrokeTransparency = 0
+	label.TextColor3 = if side == "Blue" then BLUE else RED
+	label.Text = if points > 0 then "+" .. points else tostring(points)
+	label.Parent = billboard
+
+	TweenService:Create(spot, TweenInfo.new(0.9), { Position = spot.Position + Vector3.new(0, 4, 0) }):Play()
+	task.wait(0.9)
+	spot:Destroy()
+end
+
+effect.OnClientEvent:Connect(function(kind, ...)
+	if kind == "Ball" then
+		showBall(...)
+	elseif kind == "Stop" then
+		flying[...] = nil
+	else
+		showHit(...)
+	end
+end)
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{6FE25F77-4AA6-463E-877A-376BC7EF61F5}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Main</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e9</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="R9">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- Το αρχικό μενού: διαλέγεις επίπεδο και μπαίνεις στον αγώνα.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local playRequest = ReplicatedStorage:WaitForChild("PlayRequest")
+local player = Players.LocalPlayer
+
+local NAVY = Color3.fromRGB(22, 28, 60)
+local YELLOW = Color3.fromRGB(255, 215, 40)
+local ORANGE = Color3.fromRGB(245, 150, 30)
+local WHITE = Color3.new(1, 1, 1)
+local COVER = "rbxassetid://70926614705838" -- το art/cover.jpg, ανεβασμένο στο Roblox
+
+-- Τα επίπεδα με τη σειρά. Παίζεται μόνο όποιο έχει open.
+local LEVELS = {
+	{ name = "Η ΤΑΞΗ", color = Color3.fromRGB(45, 125, 105), open = true },
+	{ name = "Η ΒΙΒΛΙΟΘΗΚΗ", color = Color3.fromRGB(80, 80, 95) },
+	{ name = "ΤΟ ΓΥΜΝΑΣΤΗΡΙΟ", color = Color3.fromRGB(80, 80, 95) },
+}
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "Menu"
+gui.ResetOnSpawn = false
+gui.ScreenInsets = Enum.ScreenInsets.None -- η αφίσα πιάνει όλη την οθόνη
+gui.DisplayOrder = 10
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local back = Instance.new("Frame")
+back.Size = UDim2.fromScale(1, 1)
+back.BackgroundColor3 = NAVY
+back.BorderSizePixel = 0
+back.Parent = gui
+
+-- Πιάνει όλο το πλάτος και πατά κάτω. Στο κινητό περισσεύει από πάνω, όπου δεν υπάρχει λογότυπο
+local cover = Instance.new("ImageLabel")
+cover.Name = "Cover"
+cover.Image = COVER
+cover.BackgroundTransparency = 1
+cover.AnchorPoint = Vector2.new(0.5, 1)
+cover.Position = UDim2.fromScale(0.5, 1)
+cover.Size = UDim2.fromScale(1, 9 / 16)
+cover.SizeConstraint = Enum.SizeConstraint.RelativeXX
+cover.Parent = gui
+
+local function addText(parent, text, size, position, font, color)
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.Size = size
+	label.Position = position
+	label.AnchorPoint = Vector2.new(0.5, 0.5)
+	label.Text = text
+	label.TextScaled = true
+	label.Font = font
+	label.TextColor3 = color
+	label.Parent = parent
+	return label
+end
+
+local function addStroke(parent, color, thickness, mode)
+	local stroke = Instance.new("UIStroke")
+	stroke.Color = color
+	stroke.Thickness = thickness
+	stroke.ApplyStrokeMode = mode or Enum.ApplyStrokeMode.Contextual
+	stroke.Parent = parent
+end
+
+local function round(parent, radius)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = radius
+	corner.Parent = parent
+end
+
+for number, level in LEVELS do
+	local card = Instance.new("TextButton")
+	card.Name = "Level" .. number
+	card.Text = ""
+	card.AutoButtonColor = level.open == true
+	card.Active = level.open == true
+	card.Size = UDim2.fromScale(0.26, 0.19)
+	card.Position = UDim2.fromScale(0.5 + (number - 2) * 0.285, 0.88)
+	card.AnchorPoint = Vector2.new(0.5, 0.5)
+	card.BackgroundColor3 = level.color
+	card.BackgroundTransparency = if level.open then 0 else 0.1
+	round(card, UDim.new(0, 16))
+	addStroke(card, if level.open then YELLOW else Color3.fromRGB(130, 130, 145), 4, Enum.ApplyStrokeMode.Border)
+	card.Parent = cover
+
+	local textColor = if level.open then WHITE else Color3.fromRGB(190, 190, 200)
+	addText(card, number .. ". " .. level.name, UDim2.fromScale(0.9, 0.3), UDim2.fromScale(0.5, 0.24), Enum.Font.GothamBlack, textColor)
+
+	local action = addText(card, if level.open then "ΠΑΙΞΕ!" else "🔒 ΣΥΝΤΟΜΑ", UDim2.fromScale(0.8, 0.44), UDim2.fromScale(0.5, 0.68), Enum.Font.GothamBlack, textColor)
+	local padding = Instance.new("UIPadding")
+	padding.PaddingTop = UDim.new(0.14, 0)
+	padding.PaddingBottom = UDim.new(0.14, 0)
+	padding.Parent = action
+	if level.open then
+		action.BackgroundTransparency = 0
+		action.BackgroundColor3 = ORANGE
+		round(action, UDim.new(0.5, 0))
+		card.Activated:Connect(function()
+			playRequest:FireServer()
+		end)
+	end
+end
+
+player:GetAttributeChangedSignal("Ready"):Connect(function()
+	gui.Enabled = false
+end)
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{3E7BD7A9-E6D0-491A-86EF-29037DAF627F}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Menu</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ea</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="R10">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- Κίνηση και έκφραση του καθηγητή. Μόνο εικόνα: πού βρίσκεται και τι βλέπει το αποφασίζει ο server.
+local RunService = game:GetService("RunService")
+
+local teacher = workspace:WaitForChild("Teacher")
+local root = teacher:WaitForChild("HumanoidRootPart")
+root:WaitForChild("Warning") -- μπαίνει τελευταίο, άρα έχουν έρθει και τα υπόλοιπα
+
+local SKIN = teacher.Head.Color
+local ANGRY_SKIN = Color3.fromRGB(235, 95, 75)
+
+local welds = {}
+local home = {}
+for _, name in { "LeftArm", "RightArm", "LeftLeg", "RightLeg", "LeftBrow", "RightBrow", "Mouth", "Head" } do
+	welds[name] = teacher[name].Weld
+	home[name] = welds[name].C0
+end
+
+local angerParts, skinParts = {}, {}
+for _, part in teacher:GetChildren() do
+	if part.Name == "Anger" then
+		table.insert(angerParts, part)
+	elseif part.Name == "Head" or part.Name == "Bald" or part.Name == "Nose" then
+		table.insert(skinParts, part)
+	end
+end
+
+-- Γυρίζει το κομμάτι γύρω από το πάνω μέρος του, δηλαδή ώμο ή γοφό.
+local function swing(name, pitch, roll)
+	local top = CFrame.new(0, teacher[name].Size.Y / 2, 0)
+	welds[name].C0 = home[name] * top * CFrame.Angles(math.rad(pitch), 0, math.rad(roll or 0)) * top:Inverse()
+end
+
+local lastPosition = root.Position
+local step, stride = 0, 0
+local anger = 0 -- από 0 ήρεμος έως 1 έξαλλος
+local leftPitch, rightPitch = 0, 0
+
+RunService.PreRender:Connect(function(deltaTime)
+	local state = workspace:GetAttribute("Teacher")
+	local now = os.clock()
+	local moved = ((root.Position - lastPosition) * Vector3.new(1, 0, 1)).Magnitude
+	lastPosition = root.Position
+	-- Στο Rage ο server τον μετακινεί πιο αραιά από τα καρέ της οθόνης, γι' αυτό η ταχύτητα εξομαλύνεται
+	local smooth = math.min(1, deltaTime * 10)
+	stride += (math.min(1, moved / deltaTime / 8) - stride) * smooth
+	step += moved * (if state == "Rage" then 1 else 1.4)
+
+	local goal = if state == "Rage" then 1 elseif state == "Watching" then 0.55 elseif state == "Warning" then 0.3 else 0
+	anger += (goal - anger) * smooth
+
+	local leg = math.sin(step) * stride * (if state == "Rage" then 55 else 32)
+	swing("LeftLeg", leg)
+	swing("RightLeg", -leg)
+
+	-- Χέρια: γράφει, δείχνει ποιον έπιασε, κυνηγά ή περπατά
+	local leftGoal, rightGoal = -leg, leg
+	if state == "Writing" and stride < 0.2 then
+		rightGoal = 125 + 12 * math.sin(now * 9)
+	elseif state == "Watching" then
+		rightGoal = 85
+	elseif state == "Rage" then
+		leftGoal, rightGoal = 95 - leg * 0.6, 95 + leg * 0.6
+	end
+	leftPitch += (leftGoal - leftPitch) * smooth
+	rightPitch += (rightGoal - rightPitch) * smooth
+	swing("LeftArm", leftPitch)
+	swing("RightArm", rightPitch, if state == "Writing" then 10 * math.sin(now * 5) else 0)
+
+	local shake = if state == "Rage" then 3 * math.sin(now * 40) else 0
+	welds.Head.C0 = home.Head * CFrame.Angles(0, 0, math.rad(shake))
+	for name, x in { LeftBrow = -1, RightBrow = 1 } do
+		welds[name].C0 = home[name] * CFrame.new(0, -0.14 * anger, -0.05) * CFrame.Angles(0, 0, math.rad(x * 28 * anger))
+	end
+	-- Το στόμα ανοίγει μόνο όταν φωνάζει
+	local open = math.max(0, anger - 0.6) / 0.4
+	teacher.Mouth.Size = Vector3.new(0.7 + 0.15 * open, 0.12 + 0.4 * open, 0.08)
+	welds.Mouth.C0 = home.Mouth * CFrame.new(0, -0.12 * open, 0)
+
+	for _, part in skinParts do
+		part.Color = SKIN:Lerp(ANGRY_SKIN, anger)
+	end
+	for _, part in angerParts do
+		part.Transparency = if state == "Rage" then 0 else 1
+	end
+end)
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{14AC3452-3D2E-4CEA-BF7D-2F3ADE55B62E}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Teacher</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003eb</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="StarterCharacterScripts" referent="RBX3A17A3B7963B4BA985EAB976895709FD">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterCharacterScripts</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ed</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="StarterPack" referent="RBXAE56B6CE73ED4CAEA52EE1A6FC8B908E">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPack</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000394</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterGui" referent="RBXE84CF1AE7F3543C28D1E6462FC20F07E">
+		<Properties>
+			<token name="ClipsDescendantsSupportsRotation">0</token>
+			<token name="InteractionMode">0</token>
+			<bool name="ResetPlayerGuiOnSpawn">true</bool>
+			<token name="RtlTextSupport">0</token>
+			<token name="ScreenOrientation">2</token>
+			<bool name="ShowDevelopmentGui">true</bool>
+			<Ref name="StudioDefaultStyleSheet">null</Ref>
+			<Ref name="StudioInsertWidgetLayerCollectorAutoLinkStyleSheet">null</Ref>
+			<token name="VirtualCursorMode">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterGui</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000395</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LocalizationService" referent="RBXE1FCED8DC8C142DD8D85EA6233DA16E6">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LocalizationService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000397</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TeleportService" referent="RBX772C88E175614E359DBC1E5DBA49BE60">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Teleport Service</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000039b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PhysicsService" referent="RBX533347DD4ED843569CF4E0AB3EE5749A">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PhysicsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000039d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="InsertService" referent="RBX77E1E2548EE043AF8CED5A3593C365A0">
+		<Properties>
+			<bool name="AllowInsertFreeModels">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">InsertService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a0</UniqueId>
+		</Properties>
+		<Item class="StringValue" referent="RBX3427AE9BDB404C239AF43B3D43363DA6">
+			<Properties>
+				<string name="Value">{CF6E1452-EC6F-4AEC-9164-E0E4060477E6}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">InsertionHash</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000d80</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="GamePassService" referent="RBX0BF06633171A4B96AD74493701B7B1FE">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GamePassService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a1</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Debris" referent="RBX42D04D8BE00E44DB9BBACEDC54463928">
+		<Properties>
+			<int name="MaxItems">1000</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Debris</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a2</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CookiesService" referent="RBX3F298D669E494CDBA16E871B8E7FCFDA">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CookiesService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Selection" referent="RBXB2DDE7F9D8B24CDF9232603FCA3C3F94">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Selection</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a4</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VRService" referent="RBXBA05FB368DC940C6B039A0BD08417840">
+		<Properties>
+			<token name="AutomaticScaling">0</token>
+			<bool name="AvatarGestures">false</bool>
+			<token name="ControllerModels">1</token>
+			<bool name="FadeOutViewOnCollision">true</bool>
+			<token name="LaserPointer">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VRService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a8</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ContextActionService" referent="RBX17111924FE8248DC8E925B20E17C8EF2">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ContextActionService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003a9</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ScriptService" referent="RBX90F91C37480B4A5B8D647E22E0809702">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ScriptService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003aa</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AssetService" referent="RBXB58E2706B9C243EC80B9FCBE6A18C998">
+		<Properties>
+			<bool name="AllowInsertFreeAssets">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AssetService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ab</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TouchInputService" referent="RBX8FFD7C67F4344865B1FE1193C5ED81B1">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TouchInputService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ad</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AvatarSettings" referent="RBX5490562ADB254E858ED6B9B104FCF358">
+		<Properties>
+			<int name="RulesSchemaVersion">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AvatarSettings</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003b3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Packages" referent="RBXAC0C2A3DD21A4CF68677BCE77D39FB07">
+		<Properties>
+			<bool name="IsDehydrated">false</bool>
+			<bool name="OverridesRecalculated">false</bool>
+			<int name="ShellPackagesCount">0</int>
+			<int name="SkippedInstancesCount">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Packages</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003b7</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="GuidRegistryService" referent="RBX6988874B792F4D8A891BFDF4794CCC50">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GuidRegistryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003b8</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServiceVisibilityService" referent="RBX31B5FB607D4842388341A2668485A70A">
+		<Properties>
+			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
+			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServiceVisibilityService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003bd</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LuaWebService" referent="RBX2F6B656A7DE44D30A5DB935101F01E6E">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LuaWebService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003cb</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ProcessInstancePhysicsService" referent="RBX17E1A79D5E2540B48703D7B459EFFDF4">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ProcessInstancePhysicsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003cc</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="R3">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedStorage</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003cd</UniqueId>
+		</Properties>
+		<Item class="ModuleScript" referent="R1">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- Οι ρυθμίσεις του παιχνιδιού. Άλλαξε έναν αριθμό, πάτα Play και δες τι γίνεται.
+return {
+	-- Γύρος (δευτερόλεπτα)
+	RoundSeconds = 120,
+	CountdownSeconds = 5,
+	ResultSeconds = 6,
+
+	-- Βολή
+	WindUpSeconds = 0.35, -- το λιγότερο που μένεις όρθιος πριν φύγει το χαρτάκι
+	RecoverSeconds = 1, -- πόσο μένεις όρθιος αφού πετάξεις
+	CancelSeconds = 0.4, -- μετά από ακύρωση, σε πόσο ξανασηκώνεσαι
+	BallSpeed = 45, -- όσο πιο κοντά κάθεσαι, τόσο πιο γρήγορα φτάνει
+	BallGravity = 12, -- μεγαλύτερο νούμερο, πιο ψηλή καμπύλη
+	BallRadius = 0.4,
+	HitRadius = 2, -- πόσο κοντά στο σώμα μετράει για χτύπημα
+
+	-- Στόχευση
+	AimHeight = 3.5, -- σημαδεύουμε στο ύψος του στήθους
+	AimDragSpeed = 1.6, -- στο κινητό, πόσο γρήγορα πάει ο στόχος με το δάχτυλο
+	AimAssistTouch = 2.5, -- στο κινητό, από πόσο κοντά κολλάει ο στόχος στον αντίπαλο
+	AimAssistRage = 8, -- το ίδιο στο Rage, για όλους
+
+	-- Αλλαγή θρανίου
+	MoveSpeed = 22,
+
+	-- Καθηγητής
+	WriteSecondsMin = 4,
+	WriteSecondsMax = 8,
+	WarningSeconds = 0.9, -- το «!» πριν γυρίσει
+	WatchSecondsMin = 2,
+	WatchSecondsMax = 3.5,
+	AgainChance = 0.2, -- πιθανότητα να ξαναγυρίσει σχεδόν αμέσως, ποτέ δύο φορές στη σειρά
+	AgainSecondsMin = 1,
+	AgainSecondsMax = 2,
+	FeintChance = 0.15, -- πιθανότητα να κάνει πως γυρίζει και να ξαναγράψει
+	CaughtSeconds = 3,
+	WalkSpeed = 8, -- όταν περπατά ανάμεσα στα θρανία
+
+	-- Θυμός, από 0 έως 100
+	FuryPerThrow = 8,
+	QuietSeconds = 3, -- τόση ησυχία χρειάζεται για να αρχίσει να πέφτει
+	FuryDropPerSecond = 2,
+	SuspiciousFury = 30, -- από εδώ και πάνω γυρίζει πιο συχνά
+	SuspiciousWriteFactor = 0.6,
+	PatrolFury = 60, -- από εδώ και πάνω περπατά ανάμεσα στα θρανία
+
+	-- Rage
+	RageRoarSeconds = 1, -- φωνάζει πριν αρχίσει να κυνηγά
+	RageSeconds = 12,
+	RagePoints = 2,
+	RagePenalty = 1, -- τόσο χάνεις αν σε πιάσει ή αν τον πετύχεις
+	RageThrowSeconds = 1.4, -- κάθε πόσο μπορείς να πετάς όσο τρέχεις
+	RageTeacherSpeed = 15, -- οι παίκτες τρέχουν με 16
+	RageCatchDistance = 3.5,
+	RageSafeSeconds = 2, -- μετά την τιμωρία δεν σε ξαναπιάνει αμέσως
+
+	-- Τελευταία ευκαιρία: όποιος χάνει πολύ και πετύχει τον καθηγητή φέρνει Rage
+	LastChanceGap = 4, -- με πόσους πόντους πρέπει να χάνει
+	LastChancePoints = 3, -- πόσο μετράει η κάθε βολή του σε αυτό το Rage
+	LastChanceHits = math.huge, -- πόσες βολές μετράνε τόσο, μετά γίνονται διπλές. math.huge: όλες
+	RivalBonusSeconds = 3, -- πόση ώρα γράφει στον αντίπαλο ότι ενεργοποιήθηκε το x3
+
+	-- Bot: πιθανότητα από 0 έως 1, κάθε BotThinkSeconds
+	BotThinkSeconds = 0.25,
+	BotThrowChance = 0.1,
+	BotEagerChance = 0.4, -- όταν σε βλέπει όρθιο ή όταν χάνει
+	BotMoveChance = 0.04,
+	BotAimSecondsMin = 0.4,
+	BotAimSecondsMax = 1,
+	BotAimError = 3, -- πόσο έξω μπορεί να πέσει. Μεγαλύτερο νούμερο, πιο εύκολο bot
+	BotMistakeChance = 0.06, -- να σηκωθεί ενώ ο καθηγητής γυρίζει
+	BotLastChance = 0.4, -- να σημαδέψει τον καθηγητή όταν έχει τελευταία ευκαιρία
+	BotRageThrowChance = 0.15,
+	BotRunSpeed = 14,
+}
+]]></ProtectedString>
+				<string name="ScriptGuid">{12CD2ECC-BE90-44F7-86B2-A6F0D74CEDA6}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Config</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e2</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="R2">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- Η τροχιά της μπάλας. Τη χρησιμοποιούν ο server και η γραμμή στόχευσης, για να συμφωνούν.
+local Config = require(script.Parent.Config)
+
+local STEP = 0.05
+local MAX_SECONDS = 3
+
+local walls = RaycastParams.new()
+walls.FilterType = Enum.RaycastFilterType.Include
+walls.FilterDescendantsInstances = { workspace:WaitForChild("Classroom") }
+walls.RespectCanCollide = true -- αλλιώς θα χτυπούσε στα αόρατα κουτιά αφής των θρανίων
+
+local Ball = {}
+
+Ball.HAND = Vector3.new(0, 1.5, 0) -- από πού φεύγει, σε σχέση με το κέντρο του σώματος
+
+-- Η ταχύτητα που χρειάζεται για να περάσει από το σημείο που σημαδεύεις.
+function Ball.launch(from, aim)
+	local target = Vector3.new(math.clamp(aim.X, -33, 33), Config.AimHeight, math.clamp(aim.Z, -27, 27))
+	local offset = target - from
+	local seconds = math.max(0.1, (offset * Vector3.new(1, 0, 1)).Magnitude / Config.BallSpeed)
+	return offset / seconds + Vector3.new(0, Config.BallGravity * seconds / 2, 0)
+end
+
+function Ball.at(from, velocity, seconds)
+	return from + velocity * seconds - Vector3.new(0, Config.BallGravity * seconds * seconds / 2, 0)
+end
+
+-- Πόσα δευτερόλεπτα πετάει μέχρι να βρει θρανίο, τοίχο ή πάτωμα.
+function Ball.flight(from, velocity)
+	for seconds = 0, MAX_SECONDS, STEP do
+		local position = Ball.at(from, velocity, seconds)
+		local move = Ball.at(from, velocity, seconds + STEP) - position
+		local wall = workspace:Spherecast(position, Config.BallRadius, move, walls)
+		if wall then
+			return seconds + STEP * wall.Distance / move.Magnitude
+		end
+	end
+	return MAX_SECONDS
+end
+
+-- Όποιος κάθεται ή έχει τιμωρία είναι καλυμμένος.
+function Ball.canHit(state)
+	return state == "Aiming" or state == "Standing" or state == "Moving" or state == "Running"
+end
+
+function Ball.touches(ball, body)
+	local offset = ball - body
+	return math.abs(offset.Y) < 2.8 and (offset * Vector3.new(1, 0, 1)).Magnitude < Config.HitRadius
+end
+
+return Ball
+]]></ProtectedString>
+				<string name="ScriptGuid">{A95A8F7B-D044-4EE0-BAB8-AA20FE6114DB}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Ball</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e3</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerScriptService" referent="R7">
+		<Properties>
+			<bool name="LoadStringEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerScriptService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003ce</UniqueId>
+		</Properties>
+		<Item class="Script" referent="R4">
+			<Properties>
+				<ProtectedString name="Source"><![CDATA[-- Όλοι οι κανόνες του παιχνιδιού τρέχουν εδώ, στον server.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+
+local Config = require(ReplicatedStorage.Config)
+local Classroom = require(script.Parent.Classroom)
+local Figures = require(script.Parent.Figures)
+
+local TEACHER_POSITION = CFrame.new(0, 3, -24)
+local AISLE_END = CFrame.new(0, 3, 20)
+local FACE_CLASS = CFrame.Angles(0, math.pi, 0)
+
+-- Οι διάδρομοι ανάμεσα στα θρανία. Εκεί τρέχει το bot στο Rage.
+local LANES_X = { -27, -15, 0, 15, 27 }
+local LANES_Z = { -17, -4, 8, 21 }
+
+local throwRequest = Instance.new("RemoteEvent")
+throwRequest.Name = "ThrowRequest"
+throwRequest.Parent = ReplicatedStorage
+local effect = Instance.new("RemoteEvent")
+effect.Name = "Effect"
+effect.Parent = ReplicatedStorage
+local playRequest = Instance.new("RemoteEvent")
+playRequest.Name = "PlayRequest"
+playRequest.Parent = ReplicatedStorage
+
+local desks = Classroom.build()
+local Ball = require(ReplicatedStorage.Ball) -- μετά την αίθουσα, γιατί τη χρειάζεται έτοιμη
+local teacher = Figures.buildTeacher()
+teacher:PivotTo(TEACHER_POSITION)
+teacher.Parent = workspace
+
+local random = Random.new()
+local fighters = {} -- fighters.Blue και fighters.Red
+local playing = false
+local teacherThread
+local lastThrow = 0
+local ballCount = 0
+local hunted -- αυτόν κυνηγά πρώτα ο καθηγητής, επειδή τον πέτυχε
+local comebackHits = 0
+local startRage -- ορίζεται πιο κάτω, τη χρειάζεται και η μπάλα
+
+-- Ό,τι χρειάζεται η οθόνη των παικτών πάει με attributes στο workspace.
+workspace:SetAttribute("Blue", 0)
+workspace:SetAttribute("Red", 0)
+workspace:SetAttribute("TimeLeft", 0)
+workspace:SetAttribute("Message", "")
+workspace:SetAttribute("Teacher", "Writing")
+workspace:SetAttribute("Fury", 0)
+workspace:SetAttribute("Comeback", "") -- η πλευρά που έφερε το Rage με τελευταία ευκαιρία
+
+---------------------------------------------------------------------
+-- Παίκτες και bot
+---------------------------------------------------------------------
+
+local function fighterOf(player)
+	for _, fighter in fighters do
+		if fighter.player == player then
+			return fighter
+		end
+	end
+	return nil
+end
+
+local function rivalOf(fighter)
+	return if fighter.side == "Blue" then fighters.Red else fighters.Blue
+end
+
+local function isExposed(fighter)
+	return Ball.canHit(fighter.state)
+end
+
+local function isRage()
+	return workspace:GetAttribute("Teacher") == "Rage"
+end
+
+local function hasLastChance(fighter)
+	local gap = workspace:GetAttribute(rivalOf(fighter).side) - workspace:GetAttribute(fighter.side)
+	return playing and not isRage() and not fighter.chanceUsed and gap >= Config.LastChanceGap
+end
+
+local function standingHeight(fighter)
+	local humanoid = fighter.humanoid
+	if not humanoid then
+		return 3
+	end
+	local legs = if humanoid.RigType == Enum.HumanoidRigType.R6 then 2 else 0
+	return humanoid.HipHeight + legs + fighter.root.Size.Y / 2
+end
+
+-- Πηγαίνει τη φιγούρα στο θρανίο της, όρθια ή καθιστή ανάλογα με το state.
+local function pose(fighter, seconds)
+	if not fighter.root then
+		return -- ο χαρακτήρας του παίκτη δεν έχει φορτώσει ακόμη
+	end
+	-- Καθιστός ακουμπά με τη μέση στο πάτωμα, για να κρύβεται πίσω από το θρανίο
+	local height = if isExposed(fighter) then standingHeight(fighter) else fighter.root.Size.Y / 2
+	local position = fighter.desk.floor + Vector3.new(0, height, 0)
+	local goal = { CFrame = CFrame.lookAt(position, position + fighter.desk.look) }
+	fighter.root.Anchored = true
+	fighter.tween = TweenService:Create(fighter.root, TweenInfo.new(seconds, Enum.EasingStyle.Linear), goal)
+	fighter.tween:Play()
+end
+
+local function setControls(player, mode)
+	player.DevComputerMovementMode = Enum.DevComputerMovementMode[mode]
+	player.DevTouchMovementMode = Enum.DevTouchMovementMode[mode]
+end
+
+-- Αφήνει τη φιγούρα να τρέξει ελεύθερα από το θρανίο της.
+local function release(fighter)
+	local root = fighter.root
+	if not root or not root:IsDescendantOf(workspace) then
+		return -- δεν φόρτωσε ακόμη ή ο παίκτης έφυγε
+	end
+	fighter.tween:Cancel()
+	local position = fighter.desk.floor + Vector3.new(0, standingHeight(fighter), 0)
+	root.CFrame = CFrame.lookAt(position, position + fighter.desk.look)
+	if fighter.player then
+		root.Anchored = false
+		root:SetNetworkOwner(fighter.player)
+		setControls(fighter.player, "UserChoice")
+	else
+		fighter.laneX, fighter.laneZ = nil, nil
+	end
+end
+
+-- Κάθε νέα κατάσταση ακυρώνει ό,τι έκανε πριν ο παίκτης (δες το fighter.action στη βολή).
+local function setState(fighter, state, seconds)
+	fighter.action += 1
+	fighter.state = state
+	fighter.velocity = Vector3.zero
+	local body = fighter.player or fighter.model
+	body:SetAttribute("State", state) -- η γραμμή στόχευσης δείχνει αν ο αντίπαλος είναι εκτεθειμένος
+	if fighter.model then
+		Figures.setSitting(fighter.model, not isExposed(fighter))
+	end
+	if state == "Running" then
+		release(fighter)
+	else
+		-- Στο Rage αρκεί που η pose τον κρατά ακίνητο. Αν έκλεινε ο χειρισμός, το κινητό θα έχανε το δάχτυλο που είναι ήδη στο joystick
+		if fighter.player and not isRage() then
+			setControls(fighter.player, "Scriptable")
+		end
+		pose(fighter, seconds)
+	end
+	return fighter.action
+end
+
+local function attachCharacter(fighter, character)
+	local root = character:WaitForChild("HumanoidRootPart")
+	fighter.humanoid = character:WaitForChild("Humanoid")
+	fighter.root = root
+	fighter.humanoid.JumpPower = 0 -- αλλιώς στο Rage γλιτώνεις τις μισές βολές χοροπηδώντας
+	if not character:IsDescendantOf(workspace) then
+		character.AncestryChanged:Wait() -- μετά από Reset έρχεται πριν μπει στην τάξη, και η release δεν θα τον άφηνε
+		task.wait() -- το Roblox τον βάζει πρώτα στο SpawnLocation
+	end
+	pose(fighter, 0.1)
+	if fighter.state == "Running" then
+		release(fighter)
+	end
+end
+
+local function newFighter(side, player)
+	local fighter = {
+		side = side,
+		player = player,
+		desk = desks[side][2],
+		state = "Seated",
+		action = 0,
+		nextThrow = 0,
+		safeUntil = 0,
+		velocity = Vector3.zero, -- μόνο για το bot. Των παικτών τη μετράει το Roblox
+	}
+	fighters[side] = fighter
+	if player then
+		player:SetAttribute("Side", side)
+		if player.Character then
+			-- Σε δικό του thread: αν ο παίκτης φύγει όσο φορτώνει, να μην κολλήσει ο γύρος
+			task.spawn(attachCharacter, fighter, player.Character)
+		end
+	else
+		fighter.model = Figures.buildBot()
+		fighter.root = fighter.model.PrimaryPart
+		fighter.model.Parent = workspace
+	end
+	setState(fighter, "Seated", 0.1)
+end
+
+---------------------------------------------------------------------
+-- Χτύπημα, αλλαγή θρανίου, τιμωρία
+---------------------------------------------------------------------
+
+-- Δίνει ή αφαιρεί πόντους και δείχνει τον αριθμό εκεί που έγινε.
+local function addPoints(fighter, points, position)
+	local score = workspace:GetAttribute(fighter.side)
+	points = math.max(points, -score) -- το σκορ δεν πέφτει κάτω από το 0
+	if points == 0 then
+		return
+	end
+	workspace:SetAttribute(fighter.side, score + points)
+	effect:FireAllClients("Hit", position, fighter.side, points)
+end
+
+local function catch(fighter)
+	if fighter == hunted then
+		hunted = nil
+	end
+	if isRage() then
+		addPoints(fighter, -Config.RagePenalty, fighter.root.Position)
+	end
+	local action = setState(fighter, "Caught", 0.2)
+	task.wait(Config.CaughtSeconds)
+	if fighter.action ~= action then
+		return
+	end
+	if isRage() then
+		fighter.safeUntil = os.clock() + Config.RageSafeSeconds
+		setState(fighter, "Running")
+	else
+		setState(fighter, "Seated", 0)
+	end
+end
+
+-- Το fighter έφερε το Rage με τελευταία ευκαιρία, ή nil όταν απλώς γέμισε η μπάρα.
+local function setComeback(fighter)
+	hunted = fighter
+	comebackHits = 0
+	workspace:SetAttribute("Comeback", if fighter then fighter.side else "")
+end
+
+-- Ακολουθεί τη μπάλα μέχρι το πρώτο πράγμα που θα βρει. Όποιος κάθεται είναι καλυμμένος.
+local function fly(thrower, aim)
+	local from = thrower.root.Position + Ball.HAND
+	local velocity = Ball.launch(from, aim)
+	local duration = Ball.flight(from, velocity)
+	ballCount += 1
+	local id = ballCount
+	effect:FireAllClients("Ball", id, from, velocity, duration)
+
+	local target = rivalOf(thrower)
+	-- Μετράει τι ίσχυε όταν έφυγε η βολή, γιατί μέχρι να φτάσει μπορεί να αρχίσει ή να τελειώσει το Rage
+	local inRage = thrower.state == "Running"
+	local lastChance = hasLastChance(thrower)
+	local elapsed = 0
+	while elapsed < duration do
+		elapsed += RunService.Heartbeat:Wait()
+		if not playing then
+			return
+		end
+		local ball = Ball.at(from, velocity, math.min(elapsed, duration))
+		if Ball.touches(ball, teacher.PrimaryPart.Position) then
+			effect:FireAllClients("Stop", id)
+			if inRage and thrower.state == "Running" then
+				catch(thrower)
+			elseif lastChance and not thrower.chanceUsed and thrower.state ~= "Caught" then
+				thrower.chanceUsed = true
+				setComeback(thrower)
+				if not isRage() then
+					startRage()
+				end
+			end
+			return
+		end
+		if target.root and isExposed(target) and Ball.touches(ball, target.root.Position) then
+			local points = if isRage() then Config.RagePoints else 1
+			if isRage() and workspace:GetAttribute("Comeback") == thrower.side then
+				points = Config.LastChancePoints
+				comebackHits += 1
+				if comebackHits >= Config.LastChanceHits then
+					workspace:SetAttribute("Comeback", "")
+				end
+			end
+			effect:FireAllClients("Stop", id)
+			addPoints(thrower, points, target.root.Position)
+			return
+		end
+	end
+end
+
+local function moveTo(fighter, desk)
+	if not playing or fighter.state ~= "Seated" or desk.side ~= fighter.side or desk == fighter.desk then
+		return
+	end
+	local seconds = (desk.floor - fighter.desk.floor).Magnitude / Config.MoveSpeed
+	fighter.desk = desk
+	local action = setState(fighter, "Moving", seconds)
+	task.wait(seconds)
+	if fighter.action == action then
+		setState(fighter, "Seated", 0.15)
+	end
+end
+
+---------------------------------------------------------------------
+-- Καθηγητής
+---------------------------------------------------------------------
+
+local function turnTeacher(state, cframe, seconds)
+	workspace:SetAttribute("Teacher", state)
+	teacher.PrimaryPart.Warning.Enabled = state == "Warning" or state == "Rage"
+	TweenService:Create(teacher.PrimaryPart, TweenInfo.new(seconds, Enum.EasingStyle.Linear), { CFrame = cframe }):Play()
+	task.wait(seconds)
+end
+
+-- Στον πίνακα βλέπει όλη την τάξη. Όταν περπατά, βλέπει μόνο ό,τι είναι μπροστά του.
+local function teacherSees(fighter)
+	local state = workspace:GetAttribute("Teacher")
+	if state == "Walking" and fighter.root then
+		local eyes = teacher.PrimaryPart.CFrame
+		return (fighter.root.Position - eyes.Position):Dot(eyes.LookVector) > 0
+	end
+	return state == "Watching"
+end
+
+local function patrol()
+	local seconds = (AISLE_END.Position - TEACHER_POSITION.Position).Magnitude / Config.WalkSpeed
+	turnTeacher("Warning", TEACHER_POSITION * FACE_CLASS, Config.WarningSeconds)
+	turnTeacher("Walking", AISLE_END * FACE_CLASS, seconds)
+	turnTeacher("Warning", AISLE_END, Config.WarningSeconds)
+	turnTeacher("Walking", TEACHER_POSITION, seconds)
+end
+
+local function runTeacher()
+	local again = false -- αν αυτή τη φορά ξαναγυρίζει σχεδόν αμέσως
+	while true do
+		turnTeacher("Writing", TEACHER_POSITION, 0.3)
+		local seconds = random:NextNumber(Config.WriteSecondsMin, Config.WriteSecondsMax)
+		if workspace:GetAttribute("Fury") >= Config.SuspiciousFury then
+			seconds *= Config.SuspiciousWriteFactor
+		end
+		if again then
+			seconds = random:NextNumber(Config.AgainSecondsMin, Config.AgainSecondsMax)
+		end
+		task.wait(seconds)
+		local wasAgain = again
+		again = false
+
+		if workspace:GetAttribute("Fury") >= Config.PatrolFury then
+			patrol()
+		else
+			turnTeacher("Warning", TEACHER_POSITION * CFrame.Angles(0, math.rad(60), 0), Config.WarningSeconds)
+			if random:NextNumber() < Config.FeintChance then
+				continue -- προσποίηση: είδες το «!», αλλά ξαναγυρίζει στον πίνακα
+			end
+			turnTeacher("Watching", TEACHER_POSITION * FACE_CLASS, 0.15)
+			task.wait(random:NextNumber(Config.WatchSecondsMin, Config.WatchSecondsMax))
+			again = not wasAgain and random:NextNumber() < Config.AgainChance
+		end
+	end
+end
+
+---------------------------------------------------------------------
+-- Rage
+---------------------------------------------------------------------
+
+local function flatOffset(from, to)
+	return (to - from) * Vector3.new(1, 0, 1)
+end
+
+-- Κυνηγά τον πιο κοντινό που μπορεί να πιάσει. Όποιος έχει τιμωρία δεν μετράει, άρα στρέφεται στον άλλον.
+local function chase(deltaTime)
+	local position = teacher.PrimaryPart.Position
+	local target, offset
+	for _, fighter in fighters do
+		if fighter.state == "Running" and fighter.root and os.clock() > fighter.safeUntil then
+			local candidate = flatOffset(position, fighter.root.Position)
+			if fighter == hunted then
+				target, offset = fighter, candidate
+				break
+			end
+			if not offset or candidate.Magnitude < offset.Magnitude then
+				target, offset = fighter, candidate
+			end
+		end
+	end
+	if not target then
+		return
+	end
+	if offset.Magnitude < Config.RageCatchDistance then
+		task.spawn(catch, target)
+		return
+	end
+	local flat = position + offset.Unit * Config.RageTeacherSpeed * deltaTime
+	-- Χοροπηδάει, γιατί περνά πάνω από τα θρανία
+	local bounced = Vector3.new(flat.X, 3 + 2 * math.abs(math.sin(os.clock() * 8)), flat.Z)
+	teacher.PrimaryPart.CFrame = CFrame.lookAt(bounced, bounced + offset)
+end
+
+-- Σε κάθε διασταύρωση το bot διαλέγει τον διάδρομο που το πάει πιο μακριά από τον καθηγητή.
+local function chooseLane(bot)
+	local best, bestX, bestZ = -math.huge, nil, nil
+	for x, laneX in LANES_X do
+		for z, laneZ in LANES_Z do
+			local lane = Vector3.new(laneX, 0, laneZ)
+			local score
+			if not bot.laneX then
+				score = -flatOffset(bot.root.Position, lane).Magnitude
+			elseif math.abs(x - bot.laneX) + math.abs(z - bot.laneZ) == 1 then
+				score = flatOffset(teacher.PrimaryPart.Position, lane).Magnitude + random:NextNumber(0, 12)
+			end
+			if score and score > best then
+				best, bestX, bestZ = score, x, z
+			end
+		end
+	end
+	bot.laneX, bot.laneZ = bestX, bestZ
+end
+
+local function runBotLegs(bot, deltaTime)
+	if not bot.laneX then
+		chooseLane(bot)
+	end
+	local position = bot.root.Position
+	local offset = flatOffset(position, Vector3.new(LANES_X[bot.laneX], 0, LANES_Z[bot.laneZ]))
+	local step = Config.BotRunSpeed * deltaTime
+	if offset.Magnitude <= step then
+		chooseLane(bot)
+		return
+	end
+	bot.velocity = offset.Unit * Config.BotRunSpeed
+	bot.root.CFrame = CFrame.lookAt(position + offset.Unit * step, position + offset)
+end
+
+local function runRage()
+	turnTeacher("Rage", teacher.PrimaryPart.CFrame, 0)
+	for _, fighter in fighters do
+		fighter.safeUntil = 0
+		if fighter.state ~= "Caught" then -- η τιμωρία συνεχίζεται, η catch τον αφήνει όταν τελειώσει
+			setState(fighter, "Running")
+		end
+	end
+	task.wait(Config.RageRoarSeconds)
+
+	local timeLeft = Config.RageSeconds
+	while timeLeft > 0 do
+		local deltaTime = RunService.Heartbeat:Wait()
+		timeLeft -= deltaTime
+		-- Η μπάρα αδειάζει και δείχνει πόσο Rage μένει
+		workspace:SetAttribute("Fury", math.max(0, math.floor(100 * timeLeft / Config.RageSeconds)))
+		chase(deltaTime)
+		if fighters.Red.model and fighters.Red.state == "Running" then
+			runBotLegs(fighters.Red, deltaTime)
+		end
+	end
+
+	workspace:SetAttribute("Teacher", "Writing")
+	for _, fighter in fighters do
+		if fighter.state ~= "Caught" then
+			setState(fighter, "Seated", 0.5)
+		end
+	end
+	runTeacher()
+end
+
+function startRage()
+	workspace:SetAttribute("Fury", 100)
+	task.cancel(teacherThread)
+	teacherThread = task.spawn(runRage)
+end
+
+local function addFury()
+	lastThrow = os.clock()
+	local fury = math.min(100, workspace:GetAttribute("Fury") + Config.FuryPerThrow)
+	workspace:SetAttribute("Fury", fury)
+	if fury == 100 then
+		setComeback(nil)
+		startRage()
+	end
+end
+
+local function velocityOf(fighter)
+	return if fighter.player then fighter.root.AssemblyLinearVelocity * Vector3.new(1, 0, 1) else fighter.velocity
+end
+
+-- Το press είναι ο αριθμός του πατήματος. Ο client δείχνει γραμμή μόνο για το πάτημα που δέχτηκε ο server.
+local function startAim(fighter, press)
+	if playing and fighter.state == "Seated" and os.clock() >= fighter.nextThrow then
+		fighter.aimStarted = os.clock()
+		if fighter.player then
+			fighter.player:SetAttribute("AimPress", press)
+		end
+		setState(fighter, "Aiming", 0.15)
+	end
+end
+
+local function cancelAim(fighter)
+	if fighter.state == "Aiming" then
+		fighter.nextThrow = os.clock() + Config.CancelSeconds
+		setState(fighter, "Seated", 0.15)
+	end
+end
+
+local function throw(fighter, aim)
+	local running = fighter.state == "Running"
+	if not playing or not (running or fighter.state == "Aiming") or os.clock() < fighter.nextThrow then
+		return
+	end
+	if running then
+		-- Φεύγει αμέσως, αλλιώς ο στόχος που τρέχει θα είχε ήδη απομακρυνθεί
+		if fighter.root then
+			fighter.nextThrow = os.clock() + Config.RageThrowSeconds
+			task.spawn(fly, fighter, aim)
+		end
+		return
+	end
+
+	local windUp = math.max(0, Config.WindUpSeconds - (os.clock() - fighter.aimStarted))
+	fighter.nextThrow = os.clock() + windUp + Config.RecoverSeconds
+	local action = fighter.action
+	task.wait(windUp)
+	-- Ο γύρος μπορεί να τέλειωσε όσο περίμενε
+	if not playing or fighter.action ~= action or not fighter.root then
+		return
+	end
+
+	task.spawn(fly, fighter, aim)
+	action = setState(fighter, "Standing", 0.15)
+	addFury()
+	task.wait(Config.RecoverSeconds)
+	if fighter.action == action then
+		setState(fighter, "Seated", 0.15)
+	end
+end
+
+---------------------------------------------------------------------
+-- Bot
+---------------------------------------------------------------------
+
+-- Σημαδεύει εκεί που θα είναι ο αντίπαλος, με λίγο λάθος.
+local function botAim(bot)
+	local target = rivalOf(bot)
+	if not bot.root or not target.root then
+		return nil
+	end
+	local position = target.root.Position
+	local seconds = flatOffset(bot.root.Position, position).Magnitude / Config.BallSpeed
+	local miss = Config.BotAimError
+	local lead = velocityOf(target) * seconds
+	if hasLastChance(bot) and random:NextNumber() < Config.BotLastChance then
+		position, lead = teacher.PrimaryPart.Position, Vector3.zero
+	end
+	return position + lead
+		+ Vector3.new(random:NextNumber(-miss, miss), 0, random:NextNumber(-miss, miss))
+end
+
+-- Κόβει κάποιο θρανίο τη βολή από τη θέση που κάθεται;
+local function botBlocked(bot)
+	local target = rivalOf(bot)
+	if not target.root then
+		return false
+	end
+	local from = bot.desk.floor + Vector3.new(0, standingHeight(bot), 0) + Ball.HAND
+	local position = target.root.Position
+	local reach = Ball.flight(from, Ball.launch(from, position)) * Config.BallSpeed
+	return reach < flatOffset(from, position).Magnitude - Config.HitRadius
+end
+
+-- Στο Rage, όποιος πετύχει τον καθηγητή χάνει πόντο. Είναι στη μέση;
+local function teacherInWay(bot, aim)
+	local from = bot.root.Position + Ball.HAND
+	local velocity = Ball.launch(from, aim)
+	for seconds = 0, Ball.flight(from, velocity), 0.05 do
+		if Ball.touches(Ball.at(from, velocity, seconds), teacher.PrimaryPart.Position) then
+			return true
+		end
+	end
+	return false
+end
+
+local function botMove(bot)
+	moveTo(bot, desks[bot.side][random:NextInteger(1, #desks[bot.side])])
+end
+
+local function botThrow(bot)
+	if bot.state ~= "Running" then
+		local careless = workspace:GetAttribute("Teacher") == "Warning"
+		startAim(bot)
+		task.wait(random:NextNumber(Config.BotAimSecondsMin, Config.BotAimSecondsMax))
+		if workspace:GetAttribute("Teacher") == "Warning" and not careless then
+			cancelAim(bot)
+			return
+		end
+	end
+	local aim = botAim(bot)
+	if aim and not (isRage() and teacherInWay(bot, aim)) then
+		throw(bot, aim)
+	end
+end
+
+local function runBot(bot)
+	while true do
+		task.wait(Config.BotThinkSeconds)
+		local teacherState = workspace:GetAttribute("Teacher")
+		local roll = random:NextNumber()
+		local behindTeacher = teacherState == "Walking" and not teacherSees(bot)
+		if teacherState == "Writing" or behindTeacher then
+			-- Όταν χάνει ρισκάρει, για να φέρει Rage και να σηκώσει όποιον κάθεται στο προβάδισμα
+			local losing = workspace:GetAttribute("Red") < workspace:GetAttribute("Blue")
+			local eager = losing or isExposed(rivalOf(bot))
+			local throwChance = if eager then Config.BotEagerChance else Config.BotThrowChance
+			if roll < throwChance then
+				if botBlocked(bot) then
+					botMove(bot)
+				else
+					botThrow(bot)
+				end
+			elseif roll < throwChance + Config.BotMoveChance then
+				botMove(bot)
+			end
+		elseif teacherState == "Rage" and roll < Config.BotRageThrowChance then
+			botThrow(bot)
+		elseif teacherState == "Warning" and roll < Config.BotMistakeChance then
+			botThrow(bot)
+		end
+	end
+end
+
+RunService.Heartbeat:Connect(function()
+	for _, fighter in fighters do
+		(fighter.player or fighter.model):SetAttribute("LastChance", hasLastChance(fighter))
+	end
+	if not playing then
+		return
+	end
+	for _, fighter in fighters do
+		if isExposed(fighter) and teacherSees(fighter) then
+			task.spawn(catch, fighter)
+		end
+	end
+end)
+
+---------------------------------------------------------------------
+-- Τι ζητούν οι παίκτες
+---------------------------------------------------------------------
+
+-- Το nextThrow κόβει το spam. Το value == value πιάνει το NaN, και η Ball.launch κρατά τον στόχο μέσα στην τάξη.
+throwRequest.OnServerEvent:Connect(function(player, action, value)
+	local fighter = fighterOf(player)
+	if not fighter then
+		return
+	end
+	if action == "Aim" and typeof(value) == "number" then
+		startAim(fighter, value)
+	elseif action == "Cancel" then
+		cancelAim(fighter)
+	elseif action == "Throw" and typeof(value) == "Vector3" and value == value then
+		throw(fighter, value)
+	end
+end)
+
+for _, list in desks do
+	for _, desk in list do
+		desk.click.MouseClick:Connect(function(player)
+			local fighter = fighterOf(player)
+			if fighter then
+				moveTo(fighter, desk)
+			end
+		end)
+	end
+end
+
+local function onPlayer(player)
+	-- Κλείνει το συνηθισμένο περπάτημα. Στο μάθημα κινείσαι μόνο από θρανίο σε θρανίο.
+	setControls(player, "Scriptable")
+	player.CharacterAdded:Connect(function(character)
+		local fighter = fighterOf(player)
+		if fighter then
+			attachCharacter(fighter, character)
+		end
+	end)
+end
+Players.PlayerAdded:Connect(onPlayer)
+for _, player in Players:GetPlayers() do
+	onPlayer(player)
+end
+
+---------------------------------------------------------------------
+-- Γύροι
+---------------------------------------------------------------------
+
+local function nameOf(fighter)
+	return if fighter.player then fighter.player.DisplayName else "Bot"
+end
+
+local function someoneLeft()
+	for _, fighter in fighters do
+		if fighter.player and fighter.player.Parent ~= Players then
+			return true
+		end
+	end
+	return false
+end
+
+local function resultMessage()
+	local blue, red = workspace:GetAttribute("Blue"), workspace:GetAttribute("Red")
+	if blue == red then
+		return "Ισοπαλία!"
+	end
+	return "Νικητής: " .. nameOf(if blue > red then fighters.Blue else fighters.Red)
+end
+
+local queue = {} -- όσοι πάτησαν «ΠΑΙΞΕ» στο μενού, με τη σειρά που θα παίξουν
+
+playRequest.OnServerEvent:Connect(function(player)
+	if not player:GetAttribute("Ready") then
+		player:SetAttribute("Ready", true)
+		table.insert(queue, player)
+	end
+end)
+Players.PlayerRemoving:Connect(function(player)
+	local place = table.find(queue, player)
+	if place then
+		table.remove(queue, place)
+	end
+end)
+
+-- Όποιος περιμένει φεύγει από το θρανίο και χάνει την πλευρά του, αλλιώς θα τον έπαιρναν για αντίπαλο.
+local function bench(player)
+	if player:GetAttribute("Side") then
+		player:SetAttribute("Side", nil)
+		player:SetAttribute("State", nil)
+		player:LoadCharacterAsync()
+	end
+end
+
+-- Επιστρέφει το μήνυμα που γράφει η οθόνη στο τέλος.
+local function playRound()
+	local bot = if fighters.Red.player then nil else fighters.Red
+	playing = true
+	lastThrow = os.clock()
+	teacherThread = task.spawn(runTeacher)
+	local botThread = if bot then task.spawn(runBot, bot) else nil
+
+	local message
+	for timeLeft = Config.RoundSeconds, 1, -1 do
+		workspace:SetAttribute("TimeLeft", timeLeft)
+		task.wait(1)
+		if not isRage() and os.clock() - lastThrow > Config.QuietSeconds then
+			workspace:SetAttribute("Fury", math.max(0, workspace:GetAttribute("Fury") - Config.FuryDropPerSecond))
+		end
+		if someoneLeft() then
+			message = "Ο αντίπαλος έφυγε"
+			break
+		elseif bot and #queue > 1 then
+			message = "Ήρθε αντίπαλος!"
+			break
+		end
+	end
+
+	playing = false
+	workspace:SetAttribute("TimeLeft", 0)
+	task.cancel(teacherThread)
+	if botThread then
+		task.cancel(botThread)
+	end
+	turnTeacher("Writing", TEACHER_POSITION, 0.3)
+	workspace:SetAttribute("Fury", 0)
+	setComeback(nil)
+	for _, fighter in fighters do
+		setState(fighter, "Seated", 0.15)
+	end
+	return message or resultMessage()
+end
+
+while true do
+	while #queue == 0 do
+		task.wait(0.1)
+	end
+
+	-- Παίζουν οι δύο πρώτοι. Αν είναι μόνο ένας, παίζει με το bot.
+	newFighter("Blue", queue[1])
+	newFighter("Red", queue[2])
+	for place = 3, #queue do
+		task.spawn(bench, queue[place])
+	end
+	workspace:SetAttribute("Blue", 0)
+	workspace:SetAttribute("Red", 0)
+
+	for count = Config.CountdownSeconds, 1, -1 do
+		workspace:SetAttribute("Message", nameOf(fighters.Blue) .. " vs " .. nameOf(fighters.Red) .. "\n" .. count)
+		task.wait(1)
+	end
+	workspace:SetAttribute("Message", "")
+
+	workspace:SetAttribute("Message", playRound() .. "\nΡεβάνς σε λίγο...")
+	task.wait(Config.ResultSeconds)
+	if fighters.Red.model then
+		fighters.Red.model:Destroy()
+	elseif #queue > 2 and not someoneLeft() then
+		-- Περιμένει κι άλλος: ο πρώτος πάει στο τέλος, άρα καθένας παίζει δύο γύρους και μετά περιμένει
+		table.insert(queue, table.remove(queue, 1))
+	end
+end
+]]></ProtectedString>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<token name="RunContext">0</token>
+				<string name="ScriptGuid">{00229EAF-1DA8-4CD6-B0B9-DA52630874D1}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Main</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e4</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="R5">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- Χτίζει την αίθουσα και επιστρέφει τα θρανία κάθε πλευράς.
+local Lighting = game:GetService("Lighting")
+
+local WOOD = Color3.fromRGB(205, 150, 90)
+local GREEN = Color3.fromRGB(45, 110, 95)
+local CREAM = Color3.fromRGB(240, 226, 202)
+local TEAL = Color3.fromRGB(105, 172, 158)
+local METAL = Color3.fromRGB(75, 85, 90)
+local WHITE = Color3.fromRGB(245, 245, 240)
+local CHALK = Color3.fromRGB(235, 240, 230)
+local NAVY = Color3.fromRGB(25, 40, 70)
+
+-- Ο πίνακας είναι στο -Z. Οι μπλε κάθονται στο -X, οι κόκκινοι στο +X, και κοιτάζονται.
+local SIDES = {
+	Blue = { sign = -1, color = Color3.fromRGB(50, 110, 235) },
+	Red = { sign = 1, color = Color3.fromRGB(225, 55, 55) },
+}
+local COLUMNS = { 8, 18 }
+local ROWS = { -10, 2, 14 }
+
+local function block(parent, name, size, position, color, material)
+	local part = Instance.new("Part")
+	part.Name = name
+	part.Size = size
+	part.Position = position
+	part.Color = color
+	part.Material = material or Enum.Material.SmoothPlastic
+	part.Anchored = true
+	part.Parent = parent
+	return part
+end
+
+-- Στολίδι: δεν σταματά ούτε μπάλες ούτε παίκτες, άρα δεν αλλάζει το παιχνίδι.
+local function decor(...)
+	local part = block(...)
+	part.CanCollide = false
+	part.CanQuery = false
+	part.CanTouch = false
+	return part
+end
+
+-- Όρθιος κύλινδρος. Στο Roblox ο κύλινδρος είναι ξαπλωμένος στον άξονα X.
+local function column(parent, name, height, width, position, color, material)
+	local part = decor(parent, name, Vector3.new(height, width, width), position, color, material)
+	part.Shape = Enum.PartType.Cylinder
+	part.Orientation = Vector3.new(0, 0, 90)
+	return part
+end
+
+local function ball(parent, name, size, position, color, material)
+	local part = decor(parent, name, Vector3.one * size, position, color, material)
+	part.Shape = Enum.PartType.Ball
+	return part
+end
+
+-- Επιφάνεια για ζωγραφική πάνω σε ένα κομμάτι.
+local function canvas(part, face, pixelsPerStud)
+	local gui = Instance.new("SurfaceGui")
+	gui.Face = face
+	gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud
+	gui.PixelsPerStud = pixelsPerStud
+	gui.LightInfluence = 1
+	gui.Parent = part
+	return gui
+end
+
+local function paint(gui, x, y, width, height, color)
+	local frame = Instance.new("Frame")
+	frame.BorderSizePixel = 0
+	frame.Position = UDim2.fromOffset(x, y)
+	frame.Size = UDim2.fromOffset(width, height)
+	frame.BackgroundColor3 = color
+	frame.Parent = gui
+	return frame
+end
+
+local function write(gui, text, x, y, width, height, color, font)
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.Position = UDim2.fromOffset(x, y)
+	label.Size = UDim2.fromOffset(width, height)
+	label.Text = text
+	label.TextColor3 = color
+	label.TextScaled = true
+	label.Font = font or Enum.Font.GothamMedium
+	label.Parent = gui
+	return label
+end
+
+local function line(gui, x1, y1, x2, y2)
+	local offset = Vector2.new(x2 - x1, y2 - y1)
+	local frame = paint(gui, (x1 + x2) / 2, (y1 + y2) / 2, offset.Magnitude, 3, CHALK)
+	frame.AnchorPoint = Vector2.new(0.5, 0.5)
+	frame.Rotation = math.deg(math.atan2(offset.Y, offset.X))
+end
+
+local function buildDesk(parent, sideName, x, z)
+	local side = SIDES[sideName]
+	local sign = side.sign
+	local model = Instance.new("Model")
+	model.Name = sideName .. "Desk"
+
+	block(model, "Top", Vector3.new(3, 0.3, 5), Vector3.new(sign * x, 3, z), WOOD, Enum.Material.Wood)
+	block(model, "Front", Vector3.new(0.2, 2.6, 5), Vector3.new(sign * (x - 1.3), 1.5, z), GREEN)
+	for _, offset in { -2.3, 2.3 } do
+		block(model, "Leg", Vector3.new(2.6, 0.3, 0.2), Vector3.new(sign * x, 2.7, z + offset), GREEN)
+		block(model, "Leg", Vector3.new(0.25, 2.8, 0.25), Vector3.new(sign * (x + 1.2), 1.4, z + offset), GREEN)
+	end
+	decor(model, "Notebook", Vector3.new(1, 0.08, 1.4), Vector3.new(sign * (x + 0.4), 3.2, z - 1), side.color)
+	decor(model, "Paper", Vector3.new(1.1, 0.04, 1.5), Vector3.new(sign * (x + 0.3), 3.18, z + 1), WHITE)
+	-- Ψηλή πλάτη: κόβει τις βολές στην ίδια ευθεία, άρα από πίσω θέση θέλει διαγώνια βολή
+	block(model, "ChairBack", Vector3.new(0.3, 2.6, 2.4), Vector3.new(sign * (x + 5), 3.3, z), WOOD, Enum.Material.Wood)
+	-- Το υπόλοιπο της καρέκλας είναι στολίδι, για να μη σκαλώνει εκεί ο παίκτης όταν αρχίζει το Rage
+	decor(model, "Seat", Vector3.new(1.9, 0.2, 2.4), Vector3.new(sign * (x + 4.6), 1.9, z), WOOD, Enum.Material.Wood)
+	for _, offset in { -1, 1 } do
+		decor(model, "ChairLeg", Vector3.new(0.2, 4.4, 0.2), Vector3.new(sign * (x + 5.25), 2.2, z + offset), GREEN)
+		decor(model, "ChairLeg", Vector3.new(0.2, 1.8, 0.2), Vector3.new(sign * (x + 3.8), 0.9, z + offset), GREEN)
+	end
+	-- Απαλό χρώμα στο πάτωμα, για να ξέρεις ποια θρανία είναι δικά σου
+	block(model, "Pad", Vector3.new(8, 0.1, 6.5), Vector3.new(sign * (x + 1.5), 0.05, z), side.color:Lerp(WHITE, 0.4))
+
+	-- Μεγάλο αόρατο κουτί, για να πατιέται εύκολα με το δάχτυλο
+	local touchBox = block(model, "TouchBox", Vector3.new(8, 4, 6.5), Vector3.new(sign * (x + 1.5), 2, z), side.color)
+	touchBox.Transparency = 1
+	touchBox.CanCollide = false
+	local click = Instance.new("ClickDetector")
+	click.MaxActivationDistance = 200
+	click.Parent = touchBox
+
+	model.Parent = parent
+	return {
+		side = sideName,
+		click = click,
+		floor = Vector3.new(sign * (x + 3), 0, z),
+		look = Vector3.new(-sign, 0, 0),
+	}
+end
+
+-- Οι στεριές της Ελλάδας για τον χάρτη, σε τετραγωνάκια: στήλη, γραμμή, μήκος.
+local GREECE = "33,1,1 19,2,8 31,2,3 13,3,21 9,4,18 28,4,5 7,5,15 25,5,1 7,6,15 6,7,9 17,7,6 5,8,10 18,8,1 21,8,1 4,9,12 27,9,2 2,10,15 2,11,1 4,11,14 5,12,14 32,12,2 6,13,12 8,14,13 9,15,14 31,15,1 5,16,1 9,16,15 31,16,2 5,17,1 9,17,5 17,17,5 23,17,2 9,18,10 20,18,2 9,19,9 26,19,1 35,19,2 10,20,9 11,21,6 11,22,6 29,22,1 11,23,1 14,23,4 37,23,1 14,24,2 17,24,1 40,26,2 40,27,1 21,29,3 20,30,11 24,31,9"
+
+local function buildFrontWall(room)
+	block(room, "BoardFrame", Vector3.new(31, 10, 0.3), Vector3.new(0, 7.5, -27.8), WOOD, Enum.Material.Wood)
+	local board = block(room, "Board", Vector3.new(30, 9, 0.3), Vector3.new(0, 7.5, -27.6), Color3.fromRGB(35, 82, 62))
+	decor(room, "ChalkTray", Vector3.new(30, 0.25, 0.7), Vector3.new(0, 2.7, -27.3), WOOD, Enum.Material.Wood)
+	decor(room, "Chalk", Vector3.new(0.7, 0.15, 0.15), Vector3.new(-6, 2.9, -27.2), WHITE)
+	decor(room, "Sponge", Vector3.new(1.2, 0.35, 0.5), Vector3.new(6, 3, -27.2), Color3.fromRGB(225, 190, 80))
+
+	local chalk = canvas(board, Enum.NormalId.Back, 30) -- 900 x 270
+	write(chalk, "Θεώρημα Πυθαγόρα", 40, 22, 260, 34, CHALK)
+	write(chalk, "α² + β² = γ²", 50, 66, 220, 46, CHALK)
+	write(chalk, "Διαγώνισμα αύριο!", 40, 200, 250, 36, Color3.fromRGB(250, 225, 120))
+	line(chalk, 610, 60, 610, 140)
+	line(chalk, 610, 140, 720, 140)
+	line(chalk, 610, 60, 720, 140)
+	line(chalk, 610, 126, 624, 126)
+	line(chalk, 624, 126, 624, 140)
+	-- Κύβος
+	for _, shift in { 0, 28 } do
+		line(chalk, 770 + shift, 80 - shift, 840 + shift, 80 - shift)
+		line(chalk, 770 + shift, 150 - shift, 840 + shift, 150 - shift)
+		line(chalk, 770 + shift, 80 - shift, 770 + shift, 150 - shift)
+		line(chalk, 840 + shift, 80 - shift, 840 + shift, 150 - shift)
+	end
+	for _, corner in { { 770, 80 }, { 840, 80 }, { 770, 150 }, { 840, 150 } } do
+		line(chalk, corner[1], corner[2], corner[1] + 28, corner[2] - 28)
+	end
+	local circle = paint(chalk, 650, 170, 76, 76, CHALK)
+	circle.BackgroundTransparency = 1
+	local round = Instance.new("UICorner")
+	round.CornerRadius = UDim.new(0.5, 0)
+	round.Parent = circle
+	local stroke = Instance.new("UIStroke")
+	stroke.Color = CHALK
+	stroke.Thickness = 3
+	stroke.Parent = circle
+	line(chalk, 640, 208, 736, 208)
+	line(chalk, 688, 160, 688, 256)
+
+	-- Χάρτης
+	decor(room, "MapFrame", Vector3.new(12, 9.4, 0.2), Vector3.new(25, 9.5, -27.9), WOOD, Enum.Material.Wood)
+	local map = decor(room, "Map", Vector3.new(11.4, 8.8, 0.2), Vector3.new(25, 9.5, -27.8), Color3.fromRGB(95, 170, 215))
+	local sea = canvas(map, Enum.NormalId.Back, 40) -- 456 x 352
+	for column, row, length in GREECE:gmatch("(%d+),(%d+),(%d+)") do
+		paint(sea, 8 + column * 10, 6 + row * 10, length * 10, 10, Color3.fromRGB(240, 222, 165))
+	end
+	write(sea, "ΕΛΛΑΔΑ", 14, 296, 190, 44, NAVY, Enum.Font.GothamBold)
+
+	-- Ρολόι
+	for _, disc in { { 3.4, 0.3, METAL }, { 3, 0.4, WHITE } } do
+		local face = decor(room, "Clock", Vector3.new(disc[2], disc[1], disc[1]), Vector3.new(-19.5, 12.6, -27.9), disc[3])
+		face.Shape = Enum.PartType.Cylinder
+		face.Orientation = Vector3.new(0, 90, 0)
+	end
+	for _, hand in { { 0.9, 60 }, { 1.2, -55 } } do
+		local part = decor(room, "ClockHand", Vector3.new(0.14, hand[1], 0.1), Vector3.zero, NAVY)
+		part.CFrame = CFrame.new(-19.5, 12.6, -27.6) * CFrame.Angles(0, 0, math.rad(hand[2])) * CFrame.new(0, hand[1] / 2, 0)
+	end
+end
+
+local function buildFurniture(room)
+	block(room, "TeacherDesk", Vector3.new(8, 3.2, 3), Vector3.new(14, 1.6, -22), WOOD, Enum.Material.Wood)
+	decor(room, "TeacherDeskTop", Vector3.new(8.5, 0.25, 3.4), Vector3.new(14, 3.3, -22), Color3.fromRGB(170, 112, 62), Enum.Material.Wood)
+	for i, color in { Color3.fromRGB(190, 50, 50), Color3.fromRGB(50, 90, 170), Color3.fromRGB(230, 180, 60) } do
+		decor(room, "Book", Vector3.new(1.8, 0.35, 1.3), Vector3.new(16 + i * 0.1, 3.25 + i * 0.35, -22), color)
+	end
+	decor(room, "Papers", Vector3.new(1.2, 0.1, 1.6), Vector3.new(12.5, 3.48, -21.8), WHITE)
+	column(room, "Mug", 0.8, 0.6, Vector3.new(10.9, 3.8, -22.4), Color3.fromRGB(215, 70, 60))
+
+	-- Βιβλιοθήκη με υδρόγειο
+	block(room, "Bookcase", Vector3.new(7, 6, 1.6), Vector3.new(-26, 3, -27.2), WOOD, Enum.Material.Wood)
+	local colors = { Color3.fromRGB(185, 55, 50), Color3.fromRGB(55, 95, 165), Color3.fromRGB(65, 135, 85), Color3.fromRGB(225, 175, 65), Color3.fromRGB(120, 75, 135) }
+	for shelf = 0, 1 do
+		decor(room, "Shelf", Vector3.new(6.4, 2.4, 0.1), Vector3.new(-26, 1.7 + shelf * 2.7, -26.38), Color3.fromRGB(105, 68, 40))
+		for i = 0, 11 do
+			local height = 1.5 + (i * 7 % 5) * 0.12
+			local x = -28.8 + i * 0.5
+			decor(room, "Book", Vector3.new(0.42, height, 0.3), Vector3.new(x, 0.5 + shelf * 2.7 + height / 2, -26.25), colors[(i + shelf * 2) % 5 + 1])
+		end
+	end
+	column(room, "GlobeStand", 0.6, 0.9, Vector3.new(-24.4, 6.3, -27.2), METAL)
+	ball(room, "Globe", 1.8, Vector3.new(-24.4, 7.4, -27.2), Color3.fromRGB(60, 140, 205))
+	column(room, "PlantPot", 1.1, 1.2, Vector3.new(-28, 6.5, -27.2), Color3.fromRGB(200, 105, 70))
+	for _, leaf in { Vector3.new(0, 0.9, 0), Vector3.new(0.6, 0.5, 0.2), Vector3.new(-0.6, 0.6, 0.1) } do
+		ball(room, "Leaf", 1.3, Vector3.new(-28, 7, -27.2) + leaf, Color3.fromRGB(75, 150, 70), Enum.Material.Grass)
+	end
+
+	-- Πόρτα και πίνακας ανακοινώσεων στον δεξιό τοίχο
+	decor(room, "DoorFrame", Vector3.new(0.3, 11, 6.6), Vector3.new(33.9, 5.5, -19), GREEN)
+	decor(room, "Door", Vector3.new(0.3, 10.4, 5.8), Vector3.new(33.8, 5.2, -19), Color3.fromRGB(175, 110, 62), Enum.Material.Wood)
+	decor(room, "DoorGlass", Vector3.new(0.3, 3, 2), Vector3.new(33.7, 7.6, -19), Color3.fromRGB(190, 220, 230))
+	ball(room, "DoorKnob", 0.5, Vector3.new(33.5, 5, -16.8), Color3.fromRGB(225, 190, 90))
+	decor(room, "NoticeFrame", Vector3.new(0.2, 6.4, 14.4), Vector3.new(33.9, 9, 2), WOOD, Enum.Material.Wood)
+	decor(room, "NoticeBoard", Vector3.new(0.2, 5.8, 13.8), Vector3.new(33.8, 9, 2), Color3.fromRGB(205, 160, 105))
+	for i, color in { WHITE, Color3.fromRGB(255, 225, 120), Color3.fromRGB(150, 205, 235), WHITE, Color3.fromRGB(245, 165, 150) } do
+		local note = decor(room, "Note", Vector3.new(0.1, 2.4, 1.8), Vector3.new(33.65, 9 + (i % 2) * 0.8 - 0.4, -6.2 + i * 2.7), color)
+		note.Orientation = Vector3.new((i * 5) % 11 - 5, 0, 0)
+	end
+end
+
+-- Αριστερός τοίχος: τρία μεγάλα παράθυρα με καλοριφέρ από κάτω.
+local function buildWindows(room)
+	for _, z in { -25.5, -8, 8, 25.5 } do
+		block(room, "WallHigh", Vector3.new(1, 7, if math.abs(z) > 20 then 7 else 4), Vector3.new(-34.5, 10.5, z), CREAM)
+	end
+	block(room, "WallHigh", Vector3.new(1, 2, 58), Vector3.new(-34.5, 15, 0), CREAM)
+	for _, z in { -16, 0, 16 } do
+		local glass = block(room, "Window", Vector3.new(0.3, 7, 12), Vector3.new(-34.5, 10.5, z), Color3.fromRGB(190, 230, 250), Enum.Material.Glass)
+		glass.Transparency = 0.8
+		glass.CastShadow = false
+		for _, offset in { -5.85, -2, 2, 5.85 } do
+			decor(room, "WindowBar", Vector3.new(0.5, 7, 0.3), Vector3.new(-34.4, 10.5, z + offset), METAL)
+		end
+		for _, y in { 7.15, 11.5, 13.85 } do
+			decor(room, "WindowBar", Vector3.new(0.5, 0.3, 12), Vector3.new(-34.4, y, z), METAL)
+		end
+		decor(room, "Sill", Vector3.new(1, 0.3, 12.6), Vector3.new(-33.8, 6.9, z), WHITE)
+		for i = 0, 9 do
+			decor(room, "Radiator", Vector3.new(0.6, 3.4, 0.6), Vector3.new(-33.6, 2.6, z - 3.6 + i * 0.8), WHITE)
+		end
+	end
+end
+
+-- Η αυλή που φαίνεται από τα παράθυρα.
+local function buildYard(room)
+	decor(room, "Yard", Vector3.new(110, 1, 150), Vector3.new(-90.5, -0.6, 0), Color3.fromRGB(150, 165, 120), Enum.Material.Grass)
+	decor(room, "Court", Vector3.new(44, 0.2, 76), Vector3.new(-66, 0, 0), Color3.fromRGB(195, 85, 65))
+	decor(room, "CourtInside", Vector3.new(34, 0.2, 64), Vector3.new(-66, 0.1, 0), Color3.fromRGB(65, 125, 185))
+	decor(room, "CourtLine", Vector3.new(34, 0.2, 0.5), Vector3.new(-66, 0.15, 0), WHITE)
+	column(room, "CourtCircle", 0.2, 13, Vector3.new(-66, 0.2, 0), WHITE)
+	column(room, "CourtCircle", 0.2, 12, Vector3.new(-66, 0.25, 0), Color3.fromRGB(195, 85, 65))
+	-- Η μπασκέτα στέκεται απέναντι από το μεσαίο παράθυρο, για να φαίνεται από μέσα
+	column(room, "HoopPole", 14, 0.8, Vector3.new(-86, 7, 0), Color3.fromRGB(40, 90, 160))
+	decor(room, "Backboard", Vector3.new(0.4, 5, 8), Vector3.new(-85, 14, 0), WHITE)
+	decor(room, "BackboardMark", Vector3.new(0.1, 1.8, 2.6), Vector3.new(-84.75, 13.4, 0), Color3.fromRGB(215, 65, 50))
+	column(room, "Hoop", 0.2, 2.6, Vector3.new(-83.4, 12.2, 0), Color3.fromRGB(235, 110, 45))
+	for z = -70, 70, 14 do
+		column(room, "FencePole", 9, 0.4, Vector3.new(-92, 4.5, z), METAL)
+	end
+	for _, y in { 2, 5, 9 } do
+		decor(room, "FenceRail", Vector3.new(0.2, 0.2, 140), Vector3.new(-92, y, 0), METAL)
+	end
+	for i, z in { -62, -44, -24, -8, 14, 30, 50, 66 } do
+		local x, height = -100 - (i % 3) * 5, 7 + (i % 3) * 1.5
+		column(room, "Trunk", height, 1.6, Vector3.new(x, height / 2, z), Color3.fromRGB(110, 80, 55), Enum.Material.Wood)
+		ball(room, "Tree", 11, Vector3.new(x, height + 3, z), Color3.fromRGB(90, 150, 70), Enum.Material.Grass)
+		ball(room, "Tree", 8, Vector3.new(x + 2, height + 6, z + 3), Color3.fromRGB(110, 170, 80), Enum.Material.Grass)
+	end
+	-- Πολυκατοικίες
+	for i, z in { -50, -12, 34 } do
+		local floors = 5 + i % 2
+		decor(room, "Building", Vector3.new(16, floors * 5, 26), Vector3.new(-130, floors * 2.5, z), if i == 2 then CREAM else WHITE)
+		for floor = 1, floors do
+			decor(room, "Balcony", Vector3.new(3, 0.5, 24), Vector3.new(-121, floor * 5 - 3.6, z), Color3.fromRGB(205, 200, 190))
+			decor(room, "BalconyDoors", Vector3.new(0.2, 2.6, 20), Vector3.new(-121.9, floor * 5 - 2, z), Color3.fromRGB(90, 115, 135))
+		end
+	end
+end
+
+local Classroom = {}
+
+function Classroom.build()
+	local room = Instance.new("Folder")
+	room.Name = "Classroom"
+
+	block(room, "Floor", Vector3.new(68, 1, 56), Vector3.new(0, -0.5, 0), Color3.fromRGB(225, 212, 196), Enum.Material.Pebble)
+	-- Απαλύνει το μωσαϊκό, για να ξεχωρίζουν οι άσπρες μπάλες
+	decor(room, "FloorPolish", Vector3.new(68, 0.04, 56), Vector3.new(0, 0, 0), Color3.fromRGB(205, 190, 172)).Transparency = 0.35
+	for _, wall in {
+		{ Vector3.new(68, 1, 1), Vector3.new(0, 0, -28.5) },
+		{ Vector3.new(68, 1, 1), Vector3.new(0, 0, 28.5) },
+		{ Vector3.new(1, 1, 58), Vector3.new(-34.5, 0, 0) },
+		{ Vector3.new(1, 1, 58), Vector3.new(34.5, 0, 0) },
+	} do
+		local size, position = wall[1], wall[2]
+		block(room, "WallLow", size * Vector3.new(1, 7, 1), position + Vector3.new(0, 3.5, 0), TEAL)
+		if position.X >= 0 then -- αριστερά είναι τα παράθυρα
+			block(room, "WallHigh", size * Vector3.new(1, 9, 1), position + Vector3.new(0, 11.5, 0), CREAM)
+		end
+	end
+	buildWindows(room)
+	buildFrontWall(room)
+	buildFurniture(room)
+	buildYard(room)
+
+	local spawn = Instance.new("SpawnLocation")
+	spawn.Size = Vector3.new(8, 0.2, 4)
+	spawn.Position = Vector3.new(0, 0.1, 25)
+	spawn.Anchored = true
+	spawn.Transparency = 1
+	spawn.Parent = room
+
+	local desks = { Blue = {}, Red = {} }
+	for sideName, list in desks do
+		for _, x in COLUMNS do
+			for _, z in ROWS do
+				table.insert(list, buildDesk(room, sideName, x, z))
+			end
+		end
+	end
+	room.Parent = workspace
+
+	Lighting.ClockTime = 14.5
+	Lighting.Brightness = 2.5
+	Lighting.Ambient = Color3.fromRGB(135, 125, 120)
+	Lighting.ColorShift_Top = Color3.fromRGB(40, 28, 10)
+	return desks
+end
+
+return Classroom
+]]></ProtectedString>
+				<string name="ScriptGuid">{AF9ACA04-F5D2-4FDF-AF5F-C003214DD5B5}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Classroom</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e6</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="R6">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<ProtectedString name="Source"><![CDATA[-- Απλές φιγούρες από κομμάτια: ο καθηγητής και το bot.
+local Figures = {}
+
+local SKIN = Color3.fromRGB(240, 190, 150)
+local DARK = Color3.fromRGB(35, 35, 40)
+local GREY = Color3.fromRGB(150, 150, 160)
+
+-- Μόνο το root είναι anchored. Τα υπόλοιπα είναι κολλημένα πάνω του και το ακολουθούν.
+-- Το base είναι σε ποιο κομμάτι κολλάει, αλλιώς στο root. Έτσι το χέρι παίρνει μαζί και την παλάμη.
+local function addPart(model, name, size, offset, color, shape, base)
+	local root = base or model.PrimaryPart
+	local part = Instance.new("Part")
+	part.Name = name
+	part.Size = size
+	part.Color = color
+	part.Shape = shape or Enum.PartType.Block
+	part.Material = Enum.Material.SmoothPlastic
+	part.CanCollide = false
+	part.Massless = true
+
+	local weld = Instance.new("Weld")
+	weld.Part0 = root
+	weld.Part1 = part
+	weld.C0 = offset
+	weld.Parent = part
+	part.Parent = model
+	return part
+end
+
+-- Στρογγυλεμένο κομμάτι που δεν χρειάζεται να είναι τέλεια μπάλα.
+local function addRound(model, name, size, offset, color, base)
+	local part = addPart(model, name, size, offset, color, nil, base)
+	local mesh = Instance.new("SpecialMesh")
+	mesh.MeshType = Enum.MeshType.Sphere
+	mesh.Parent = part
+	return part
+end
+
+local function newModel(name)
+	local model = Instance.new("Model")
+	model.Name = name
+
+	local root = Instance.new("Part")
+	root.Name = "HumanoidRootPart"
+	root.Size = Vector3.new(2, 2, 1)
+	root.Transparency = 1
+	root.CanCollide = false
+	root.Anchored = true
+	root.CFrame = CFrame.new(0, 3, 0)
+	root.Parent = model
+	model.PrimaryPart = root
+	return model
+end
+
+local function buildFigure(name, shirt, trousers, hair)
+	local model = newModel(name)
+	addPart(model, "Torso", Vector3.new(2, 2, 1), CFrame.new(), shirt)
+	addPart(model, "Head", Vector3.new(1.3, 1.3, 1.3), CFrame.new(0, 1.65, 0), SKIN)
+	addPart(model, "LeftArm", Vector3.new(0.9, 2, 1), CFrame.new(-1.45, 0, 0), shirt)
+	addPart(model, "RightArm", Vector3.new(0.9, 2, 1), CFrame.new(1.45, 0, 0), shirt)
+	addPart(model, "LeftLeg", Vector3.new(0.95, 2, 1), CFrame.new(-0.5, -2, 0), trousers)
+	addPart(model, "RightLeg", Vector3.new(0.95, 2, 1), CFrame.new(0.5, -2, 0), trousers)
+	for _, x in { -0.3, 0.3 } do
+		addPart(model, "Eye", Vector3.new(0.18, 0.25, 0.1), CFrame.new(x, 1.75, -0.65), DARK)
+	end
+	if hair then
+		addPart(model, "Hair", Vector3.new(1.5, 0.5, 1.5), CFrame.new(0, 2.4, 0.05), hair)
+	end
+	return model
+end
+
+-- Καθιστός απλώνει τα πόδια μπροστά, για να μη βυθίζονται στο πάτωμα.
+function Figures.setSitting(model, sitting)
+	local legs = if sitting then CFrame.new(0, -0.5, -1.5) * CFrame.Angles(math.rad(90), 0, 0) else CFrame.new(0, -2, 0)
+	model.LeftLeg.Weld.C0 = CFrame.new(-0.5, 0, 0) * legs
+	model.RightLeg.Weld.C0 = CFrame.new(0.5, 0, 0) * legs
+end
+
+function Figures.buildBot()
+	return buildFigure("Bot", Color3.fromRGB(205, 45, 45), Color3.fromRGB(55, 55, 65), Color3.fromRGB(95, 55, 35))
+end
+
+-- Τα χέρια, τα πόδια και το πρόσωπο τα κουνά ο Teacher.client. Εδώ είναι στην ήρεμη στάση.
+function Figures.buildTeacher()
+	local model = newModel("Teacher")
+	local white = Color3.fromRGB(245, 245, 245)
+	local mustard = Color3.fromRGB(190, 145, 40)
+	local red = Color3.fromRGB(175, 25, 35)
+	local brown = Color3.fromRGB(85, 60, 45)
+	local turn = function(degrees)
+		return CFrame.Angles(0, 0, math.rad(degrees))
+	end
+
+	-- Σώμα
+	addPart(model, "Torso", Vector3.new(2, 2, 1), CFrame.new(), white)
+	addPart(model, "Vest", Vector3.new(2.08, 1.8, 1.12), CFrame.new(0, -0.1, 0), mustard)
+	addRound(model, "Belly", Vector3.new(1.9, 1.6, 1), CFrame.new(0, -0.3, -0.3), mustard)
+	addPart(model, "Belt", Vector3.new(2.1, 0.22, 1.14), CFrame.new(0, -0.95, 0), DARK)
+	addPart(model, "ShirtFront", Vector3.new(0.75, 0.75, 0.1), CFrame.new(0, 0.75, -0.55) * turn(45), white)
+	addPart(model, "Tie", Vector3.new(0.3, 0.85, 0.1), CFrame.new(0, 0.42, -0.72), red)
+	addPart(model, "TieKnot", Vector3.new(0.36, 0.26, 0.16), CFrame.new(0, 0.88, -0.66), red)
+	for _, x in { -1, 1 } do
+		addPart(model, "Collar", Vector3.new(0.5, 0.2, 0.2), CFrame.new(x * 0.34, 1.02, -0.52) * turn(x * 25), white)
+	end
+
+	for _, side in { "Left", "Right" } do
+		local x = if side == "Left" then -1 else 1
+		local arm = addPart(model, side .. "Arm", Vector3.new(0.95, 1.25, 1.05), CFrame.new(x * 1.48, 0.38, 0), white)
+		addPart(model, "Cuff", Vector3.new(1.05, 0.25, 1.15), CFrame.new(0, -0.6, 0), white, nil, arm)
+		addPart(model, "Hand", Vector3.new(0.82, 1, 0.9), CFrame.new(0, -1.05, 0), SKIN, nil, arm)
+		if side == "Right" then
+			addPart(model, "Chalk", Vector3.new(0.15, 0.5, 0.15), CFrame.new(0, -1.7, -0.2), white, nil, arm)
+		end
+		local leg = addPart(model, side .. "Leg", Vector3.new(0.96, 1.7, 1), CFrame.new(x * 0.5, -1.85, 0), brown)
+		addPart(model, "Shoe", Vector3.new(1, 0.4, 1.4), CFrame.new(0, -0.95, -0.2), DARK, nil, leg)
+	end
+
+	-- Κεφάλι: φαλακρός πάνω, σγουρά στα πλάγια
+	local head = addPart(model, "Head", Vector3.new(1.7, 1.6, 1.5), CFrame.new(0, 1.85, 0), SKIN)
+	addRound(model, "Bald", Vector3.new(1.68, 0.9, 1.48), CFrame.new(0, 0.75, 0), SKIN, head)
+	for _, curl in {
+		{ 1.05, 0.5, 0, 0.95 }, { 1.2, 0.05, 0.1, 0.9 }, { 1, -0.35, 0.2, 0.75 }, { 0.95, 0.75, 0.45, 0.8 },
+		{ 1.3, 0.4, 0.45, 0.85 }, { 0.65, 0.35, 0.8, 0.85 }, { 0.7, -0.2, 0.8, 0.8 },
+	} do
+		for _, x in { -1, 1 } do
+			addPart(model, "Curl", Vector3.one * curl[4], CFrame.new(x * curl[1], curl[2], curl[3]), GREY, Enum.PartType.Ball, head)
+		end
+	end
+
+	-- Πρόσωπο
+	addRound(model, "Nose", Vector3.new(0.36, 0.4, 0.4), CFrame.new(0, -0.1, -0.85), SKIN, head)
+	for _, x in { -1, 1 } do
+		addRound(model, "Eye", Vector3.new(0.46, 0.5, 0.16), CFrame.new(x * 0.4, 0.2, -0.74), white, head)
+		addRound(model, "Pupil", Vector3.new(0.18, 0.24, 0.1), CFrame.new(x * 0.34, 0.18, -0.82), DARK, head)
+		addPart(model, if x < 0 then "LeftBrow" else "RightBrow", Vector3.new(0.62, 0.15, 0.14), CFrame.new(x * 0.42, 0.66, -0.8), DARK, nil, head)
+		addRound(model, "Moustache", Vector3.new(0.72, 0.34, 0.34), CFrame.new(x * 0.3, -0.36, -0.82) * turn(x * -14), GREY, head)
+		-- Σκελετός γυαλιών, λίγο στραβός
+		local lens = CFrame.new(0, 0.2, -0.9) * turn(5) * CFrame.new(x * 0.42, 0, 0)
+		for _, bar in { { 0, 0.32, 0.74, 0.1 }, { 0, -0.32, 0.74, 0.1 }, { 0.36, 0, 0.1, 0.7 }, { -0.36, 0, 0.1, 0.7 } } do
+			addPart(model, "Glasses", Vector3.new(bar[3], bar[4], 0.1), lens * CFrame.new(bar[1], bar[2], 0), DARK, nil, head)
+		end
+	end
+	addPart(model, "Mouth", Vector3.new(0.7, 0.12, 0.08), CFrame.new(0, -0.6, -0.76), Color3.fromRGB(90, 20, 25), nil, head)
+
+	-- Φαίνονται μόνο στο Rage
+	for _, degrees in { 45, 135, 225, 315 } do
+		addPart(model, "Anger", Vector3.new(0.09, 0.26, 0.08), CFrame.new(0.42, 0.95, -0.68) * turn(degrees) * CFrame.new(0, 0.2, 0), Color3.fromRGB(230, 20, 20), nil, head)
+	end
+	for i = -3, 3 do
+		local spike = addPart(model, "Anger", Vector3.new(0.28, if i % 2 == 0 then 1.7 else 1.1, 0.1), CFrame.new(0, 0.5, 0.5) * turn(i * 24) * CFrame.new(0, 2.1, 0), if i % 2 == 0 then Color3.fromRGB(255, 205, 40) else Color3.fromRGB(255, 120, 30), nil, head)
+		spike.Material = Enum.Material.Neon
+	end
+	for _, part in model:GetChildren() do
+		if part.Name == "Anger" then
+			part.Transparency = 1
+		end
+	end
+
+	local billboard = Instance.new("BillboardGui")
+	billboard.Name = "Warning"
+	billboard.Size = UDim2.fromScale(4, 4)
+	billboard.StudsOffset = Vector3.new(0, 5, 0)
+	billboard.AlwaysOnTop = true
+	billboard.Enabled = false
+	local label = Instance.new("TextLabel")
+	label.Size = UDim2.fromScale(1, 1)
+	label.BackgroundTransparency = 1
+	label.Text = "!"
+	label.TextScaled = true
+	label.Font = Enum.Font.GothamBlack
+	label.TextColor3 = Color3.fromRGB(255, 70, 50)
+	label.TextStrokeTransparency = 0
+	label.Parent = billboard
+	billboard.Parent = model.PrimaryPart
+	return model
+end
+
+return Figures
+]]></ProtectedString>
+				<string name="ScriptGuid">{E404A418-CAFD-4FB0-8503-6471A43AA969}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Figures</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003e7</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerStorage" referent="RBX31CB445326D140A681EE9DFED06C99D2">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerStorage</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003cf</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoService" referent="RBX92781234F9A44566A93A4EDD1855CD53">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003de</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="HttpService" referent="RBX6A3AC268EBCD4F0AB4EAFC1F87BAD90F">
+		<Properties>
+			<bool name="HttpEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">HttpService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db895000003df</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="RBX81781476215444E3BB0CFB5AFE6D1499">
+		<Properties>
+			<Color3 name="Ambient">
+				<R>0.5</R>
+				<G>0.5</G>
+				<B>0.5</B>
+			</Color3>
+			<float name="AmbientOcclusionIntensity">1</float>
+			<float name="Brightness">1</float>
+			<Color3 name="ColorShift_Bottom">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<Color3 name="ColorShift_Top">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<float name="EnvironmentDiffuseScale">0</float>
+			<float name="EnvironmentSpecularScale">0</float>
+			<float name="ExposureCompensation">0</float>
+			<token name="ExtendLightRangeTo120">0</token>
+			<Color3 name="FogColor">
+				<R>0.75</R>
+				<G>0.75</G>
+				<B>0.75</B>
+			</Color3>
+			<float name="FogEnd">100000</float>
+			<float name="FogStart">0</float>
+			<float name="GeographicLatitude">41.7332993</float>
+			<bool name="GlobalShadows">false</bool>
+			<token name="LightAttenuationMode">0</token>
+			<token name="LightingStyle">1</token>
+			<Color3 name="OutdoorAmbient">
+				<R>0.5</R>
+				<G>0.5</G>
+				<B>0.5</B>
+			</Color3>
+			<bool name="Outlines">true</bool>
+			<bool name="PrioritizeLightingQuality">false</bool>
+			<float name="ShadowSoftness">0.5</float>
+			<token name="Technology">2</token>
+			<string name="TimeOfDay">14:00:00</string>
+			<BinaryString name="AttributesSerialize">AQAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMB</BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Lighting</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000406</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LodDataService" referent="RBXBEF8C60931E845D5ABA385D0662C2840">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LodDataService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000409</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoScreenCaptureService" referent="RBXE73D35058611471EB06E201B9503E03C">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoScreenCaptureService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000040b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TestService" referent="RBXA439A089D2994B40BF14ECD4CC00D1AA">
+		<Properties>
+			<bool name="AutoRuns">true</bool>
+			<string name="Description"></string>
+			<bool name="ExecuteWithStudioRun">false</bool>
+			<bool name="IsPhysicsEnvironmentalThrottled">true</bool>
+			<bool name="IsSleepAllowed">true</bool>
+			<int name="NumberOfPlayers">0</int>
+			<double name="SimulateSecondsLag">0</double>
+			<bool name="ThrottlePhysicsToRealtime">true</bool>
+			<double name="Timeout">10</double>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TestService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000048e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VirtualInputManager" referent="RBX3F96C1D6997A4271BDF3EB5011BE19AE">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VirtualInputManager</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db89500000689</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AnimationFromVideoCreatorService" referent="RBX038B142C8D5F44B190F0053528F14278">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Instance</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000068a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SerializationService" referent="RBXF213A1B0DAE44375A3E558A798C28F44">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SerializationService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5a41367c6dc1ca000b3db8950000069a</UniqueId>
+		</Properties>
+	</Item>
+	<SharedStrings>
+		<SharedString md5="leDEa27wHRPaBssaK0OoqQ==">AQAAABUAAAACAAAAan8/AAUAAAAAAAADAAAAP39rIAMAAAAAAAAEAAAAf2Y/MAMAAAAAAAAF
+AAAAilY+UAMAAAAAAAAGAAAAj35fEAUAAAAAAAAHAAAAi21PEAIAAAAAAAAIAAAAZmxvgAMA
+AAAAAAAJAAAAZbDqEAYAAAAAAAAKAAAAw8faMAUAAAAAAAALAAAAiVpHkAMAAAAAAAAMAAAA
+Oi4kQAUAAAAAAAANAAAAHh4lFAMAAAAAAAAOAAAAZlw7UAUAAAAAAAAPAAAA6JxKJAMAAAAA
+AAAQAAAAc3trYAUAAAAAAAARAAAAhHtacAMAAAAAAAASAAAAgcLgAAYAAAAAAAATAAAAc4RK
+BAUAAAAAAAAUAAAAxr21cAUAAAAAAAAVAAAAzq2UNAMAAAAAAAAWAAAAlJSMRAMAAAAAAAA=</SharedString>
+		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+	</SharedStrings>
+</roblox>
